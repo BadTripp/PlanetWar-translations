@@ -1,4 +1,11 @@
 {
   "nextJump": "NEXT JUMP",
-  "nextJump2": "NEXT JUMP → {name}"
+  "nextJump2": "NEXT JUMP → {name}",
+  "riftOwn": "→ {name} · Your run · {pilots}/{cap}",
+  "riftJoin": "→ {name} · {host}'s run · Wave {wave} · {pilots}/{cap}",
+  "riftFull": "{name} · {host}'s run · Full {pilots}/{cap}",
+  "riftWait": "{name} · Paused · Wait for {host}",
+  "riftLocked": "{name} · Squad uses the leader's rift",
+  "riftOpenOwn": "→ {name} · Start your run",
+  "riftFullReserved": "{name} · {host}'s run · Full: last place kept for {host}"
 }

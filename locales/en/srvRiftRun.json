@@ -10,5 +10,8 @@
   "wavesSurvivedFull": "{length, plural, one {# wave} other {# waves}} survived · first-clear Aether",
   "ammoCache": "{tier, select, common {Common} uncommon {Uncommon} rare {Rare} epic {Epic} other {JACKPOT}} laser cache · {items}",
   "runPaysFullAether": "First clear: this run pays the rift's Aether ({aether} AE left). After that, every clear drops a random laser-ammo cache instead.",
-  "runPaysAmmoCache": "Repeat run: this rift's Aether is already yours. Clearing it drops a random laser-ammo cache, bigger in harder rifts."
+  "runPaysAmmoCache": "Repeat run: this rift's Aether is already yours. Clearing it drops a random laser-ammo cache, bigger in harder rifts.",
+  "leftSquadLeaveAfterWave": "You left the squad: you will leave this rift before the next wave starts.",
+  "sentHomeLeftSquad": "You left the squad, so you left the rift.",
+  "hostLeftSquadLeaveAfterWave": "{name} left the squad and this is their rift: you will leave it before the next wave starts."
 }

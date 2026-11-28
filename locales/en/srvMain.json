@@ -3,5 +3,13 @@
   "thisEventIsClosed": "This event is closed.",
   "thisRiftIsNot": "This rift is not open.",
   "theClanRiftIs": "The clan rift is full ({CLAN_RIFT_MAX_PILOTS} pilots).",
-  "youNeedLevelTo": "You need level {minLevel} to enter {name}."
+  "youNeedLevelTo": "You need level {minLevel} to enter {name}.",
+  "squadRiftOpened": "{name} opened the {rift}: the portal is in your company's X-1 sector.",
+  "joinedSquadRift": "You joined {name}'s {rift}. Your own fragments were not used.",
+  "squadRiftFull": "{name} is full ({cap} pilots).",
+  "waitForLeaderRift": "{name}'s {rift} is paused: wait for {name} to enter. In a squad, everybody uses the leader's rift.",
+  "squadUsesLeaderRift": "In a squad you can only enter the leader's {rift}. Leave the squad to use your own, or ask to be made leader.",
+  "finishOwnRiftFirst": "You can finish your own {rift}. Once you leave it, the squad uses {name}'s rift.",
+  "leadLockedDuringRift": "You cannot hand over the lead while your squad is inside your rift.",
+  "squadRiftResumeFromPortal": "The {rift} run was interrupted. Enter again from the portal in your company's X-1 sector."
 }
