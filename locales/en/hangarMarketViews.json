@@ -192,5 +192,6 @@
   "shipNext": "Next ship",
   "outfitOptions": "Build options",
   "fitBest": "Fit best",
-  "fitBestTip": "Fit the strongest {kind} you own"
+  "fitBestTip": "Fit the strongest {kind} you own",
+  "plusAether": " + {ae} AE"
 }

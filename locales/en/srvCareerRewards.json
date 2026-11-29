@@ -18,5 +18,7 @@
   "newPathStartedDay": "New path started · day 1/30",
   "dayOf30": "Day {day}/30{restored, plural, =0 {} one { · # skipped day restored} other { · # skipped days restored}}",
   "restoringNeedsAether": "Restoring needs {cost, number} Aether.",
-  "milestoneLog": "{claimed, plural, one {Milestone reward claimed} other {# milestone rewards claimed}} · {items}"
+  "milestoneLog": "{claimed, plural, one {Milestone reward claimed} other {# milestone rewards claimed}} · {items}",
+  "weeklyChestOpened": "Weekly chest opened",
+  "weeklyChestSub": "All three weekly quests of your level done"
 }
