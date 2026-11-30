@@ -1,5 +1,8 @@
 {
   "hasEnded": "{name} has ended.",
   "eventOpenUntil": "{name} is open until {closes} (Rome). Find the portal on your company's X-1 · level {level}+.",
-  "eventOpenUntilBonus": "{name} is open until {closes} (Rome). Find the portal on your company's X-1 · level {level}+. Alien rewards {bonus}%."
+  "eventOpenUntilBonus": "{name} is open until {closes} (Rome). Find the portal on your company's X-1 · level {level}+. Alien rewards {bonus}%.",
+  "endedWinner": "{name} is over: {company} wins with {points, number} points.",
+  "endedTie": "{name} is over: a tie at the top with {points, number} points.",
+  "winBonus": "Your company won: +{pct}% alien rewards on your company's sectors for the next {minutes} minutes."
 }

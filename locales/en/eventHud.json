@@ -4,5 +4,16 @@
   "aliens": "{alive, plural, one {# alien} other {# aliens}}",
   "pilots": "{pilots, plural, one {# pilot} other {# pilots}}",
   "closesIn": "closes in {left}",
-  "isOpenPortalIn": "<b>{name} is open</b><span>Portal in this sector · level {minLevel}+</span>{rw}<span>closes in {left}</span>"
+  "isOpenPortalIn": "<b>{name} is open</b><span>Portal in this sector · level {minLevel}+</span>{rw}<span>closes in {left}</span>",
+  "scoreTitle": "Company score",
+  "scoreYou": "You",
+  "scoreFinal": "Final score",
+  "scoreAlien": "+{pts} alien · {pilot}",
+  "scoreHeavy": "+{pts} heavy alien · {pilot}",
+  "scorePvp": "+{pts} pilot down · {pilot}",
+  "scoreWave": "+{pts} wave cleared",
+  "scoreLive": "Live",
+  "bonusWhy": "{name} win",
+  "bonusHere": "Alien rewards bonus: active in this sector",
+  "bonusAway": "Alien rewards bonus: only in your company's sectors"
 }
