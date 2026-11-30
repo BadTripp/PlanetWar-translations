@@ -1,0 +1,11 @@
+{
+  "cannotGoThere": "Creator pilots cannot go there.",
+  "noSuchMission": "That mission is not active.",
+  "notOnline": "That creator pilot is not online.",
+  "failed": "The creator request failed. Try again.",
+  "notHere": "Leave rifts and event arenas first, and wait until your ship is ready.",
+  "inCombat": "You are in combat. Wait a few seconds.",
+  "badName": "Choose a valid pilot name.",
+  "nameTaken": "That name is already taken.",
+  "notAsCreator": "Not available while playing a creator pilot."
+}

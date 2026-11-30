@@ -7,5 +7,6 @@
   "alliedPilotsAreProtected": "Allied pilots are protected in this event.",
   "alliedPilotsAreProtected2": "Allied pilots are protected in low sectors.",
   "youAreAboveLevel": "Only pilots up to level {max} can fight here.",
-  "pilotsAboveLevelAre": "Pilots above level {max} cannot be attacked here."
+  "pilotsAboveLevelAre": "Pilots above level {max} cannot be attacked here.",
+  "creatorPilotsAreApart": "Creator recording pilots cannot fight regular pilots."
 }

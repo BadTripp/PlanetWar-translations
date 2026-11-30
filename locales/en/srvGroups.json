@@ -5,5 +5,6 @@
   "groupFull88": "Group full (8/8).",
   "inviteSentTo": "Invite sent to {name}.",
   "inviteExpired": "Invite expired.",
-  "theGroupIsNo": "The group is no longer available."
+  "theGroupIsNo": "The group is no longer available.",
+  "creatorsGroupApart": "Creator recording pilots can group only with other creator pilots."
 }

@@ -16,7 +16,7 @@
   "upNext": "Up next",
   "active": "▶ Active",
   "done": "✓ Done",
-  "locked": "🔒 Locked",
+  "locked": "Locked",
   "paid": "✓ Paid",
   "countsByItself": "↻ Counts by itself",
   "ready": "★ Ready",
@@ -117,5 +117,11 @@
   "abandonToFreeSlot": "Abandon an active mission to free a slot",
   "weeklyBandNote": "You can run the weekly quests of your level and the {WEEKLY_BAND} levels below it. Finish all of them to open the weekly chest: Aether, data cores and rift keys.",
   "weeklyChestOpened": "This week's chest is already open.",
-  "ore": "ore"
+  "ore": "ore",
+  "briefObjective": "Objective",
+  "briefRewards": "Rewards",
+  "levelStep": "Level {level}",
+  "prevLevel": "Previous level",
+  "nextLevel": "Next level",
+  "youAreHere": "you are here"
 }
