@@ -116,5 +116,6 @@
   "accept": "Accept",
   "abandonToFreeSlot": "Abandon an active mission to free a slot",
   "weeklyBandNote": "You can run the weekly quests of your level and the {WEEKLY_BAND} levels below it. Finish all of them to open the weekly chest: Aether, data cores and rift keys.",
-  "weeklyChestOpened": "This week's chest is already open."
+  "weeklyChestOpened": "This week's chest is already open.",
+  "ore": "ore"
 }

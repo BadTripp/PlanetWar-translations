@@ -43,5 +43,11 @@
   "gatesAndSectors": "Gates and sectors",
   "gatesLeadToFarther": "Gates lead to farther sectors with stronger aliens and better rewards. Fly onto a gate and press J. The Galaxy screen (M) shows the way.",
   "gatesLeadToFarther2": "Gates lead to farther sectors with stronger aliens and better rewards. Fly onto a gate and tap JUMP. The Galaxy screen shows the way.",
-  "trainingComplete": "Training complete"
+  "trainingComplete": "Training complete",
+  "yourFirstMission": "Your first mission",
+  "yourFirstMissionText": "First harvest: fly to a resource node in this sector and harvest at least 1 ore. Active missions show here, with what to do next. Reward: Dart Rockets and Arc Cells.",
+  "yourFirstMissionText2": "First harvest: fly to a resource node in this sector and harvest at least 1 ore. Active missions show here, with what to do next. Reward: Dart Rockets and Arc Cells.",
+  "missionBoard": "The mission board",
+  "missionBoardText": "Open Missions here to accept more missions, daily operations and weekly quests. From now on, the sector is yours to explore.",
+  "missionBoardText2": "Tap ☰ and open Missions to accept more missions, daily operations and weekly quests. From now on, the sector is yours to explore."
 }
