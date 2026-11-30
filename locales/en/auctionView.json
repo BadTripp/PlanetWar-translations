@@ -48,5 +48,6 @@
   "histWinner": "Winner",
   "histPrice": "Winning bid",
   "histYou": "You",
-  "histUnsold": "No bids"
+  "histUnsold": "No bids",
+  "notEnoughPilots": "Not enough pilots can bid on this yet ({eligible}/{need} can afford the starting bid)"
 }

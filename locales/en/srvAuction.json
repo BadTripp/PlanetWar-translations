@@ -15,5 +15,6 @@
   "skin": "{key} skin",
   "minimumBid": "Minimum bid: {min, number} CR.",
   "bidPlaced": "Bid placed: {amount, number} CR on {lot}.",
-  "outbid": "You were outbid at auction ({lot}): {amount, number} CR refunded."
+  "outbid": "You were outbid at auction ({lot}): {amount, number} CR refunded.",
+  "notEnoughPilots": "Auction locked: not enough pilots can afford this lot ({eligible}/{need})."
 }

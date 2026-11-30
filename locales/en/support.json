@@ -68,6 +68,8 @@
   "liveTitle": "Live farm",
   "liveSession": "This session: {time}",
   "perHour": "per hour",
+  "liveReset": "Reset",
+  "liveResetAll": "Reset all",
   "m.credits": "Credits",
   "m.xp": "XP",
   "m.kills": "Aliens",
@@ -129,5 +131,9 @@
   "how3t": "Link",
   "upKicker": "NEXT RANK",
   "upTitle": "Become a Colonel",
-  "upText": "Colour and animate your name, add a motto and GIF picture, see live farm stats and tint the HUD."
+  "upText": "Colour and animate your name, add a motto and GIF picture, see live farm stats and tint the HUD.",
+  "codeTitle": "Redeem a code",
+  "codeText": "Got a code from an event or the community? Enter it here to claim its rewards. Each code works once per account.",
+  "codePlaceholder": "Enter code",
+  "codeRedeem": "Redeem"
 }

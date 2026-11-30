@@ -1,0 +1,12 @@
+{
+  "signIn": "Sign in with an account to redeem codes.",
+  "invalid": "That is not a valid code.",
+  "missing": "This code does not exist.",
+  "inactive": "This code is no longer active.",
+  "expired": "This code has expired.",
+  "usedUp": "This code has reached its use limit.",
+  "already": "You already redeemed this code.",
+  "unavailable": "Codes are unavailable right now. Try again in a moment.",
+  "title": "Code redeemed",
+  "redeemed": "Code {code} redeemed: {text}"
+}

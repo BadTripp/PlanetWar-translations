@@ -11,5 +11,6 @@
   "squadUsesLeaderRift": "In a squad you can only enter the leader's {rift}. Leave the squad to use your own, or ask to be made leader.",
   "finishOwnRiftFirst": "You can finish your own {rift}. Once you leave it, the squad uses {name}'s rift.",
   "leadLockedDuringRift": "You cannot hand over the lead while your squad is inside your rift.",
-  "squadRiftResumeFromPortal": "The {rift} run was interrupted. Enter again from the portal in your company's X-1 sector."
+  "squadRiftResumeFromPortal": "The {rift} run was interrupted. Enter again from the portal in your company's X-1 sector.",
+  "guestRiftTicket": "Joining {rift} costs a rift key, or {aether} Aether without keys."
 }

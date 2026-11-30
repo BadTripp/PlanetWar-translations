@@ -13,5 +13,6 @@
   "runPaysAmmoCache": "Repeat run: this rift's Aether is already yours. Clearing it drops a random laser-ammo cache, bigger in harder rifts.",
   "leftSquadLeaveAfterWave": "You left the squad: you will leave this rift before the next wave starts.",
   "sentHomeLeftSquad": "You left the squad, so you left the rift.",
-  "hostLeftSquadLeaveAfterWave": "{name} left the squad and this is their rift: you will leave it before the next wave starts."
+  "hostLeftSquadLeaveAfterWave": "{name} left the squad and this is their rift: you will leave it before the next wave starts.",
+  "guestNoShare": "No reward this time: deal a fair share of the damage to be paid in a squad rift."
 }
