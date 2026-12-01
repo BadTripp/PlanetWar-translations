@@ -21,6 +21,7 @@
   "laserAmmo": "LASER AMMO",
   "drainsTheTargetSShield": "Drains the target's shield, never its hull, and adds every point drained to your own shield. Does nothing once the target's shield is empty. Consumed on every shot.",
   "firesXDamageLaser": "Fires x{mult} damage laser cells. Consumed on every shot.",
+  "firesXDamageLaserCost": "Fires x{mult} damage laser cells. Uses {cost} cells per laser on every shot.",
   "standardLaserCellsUnlimited": "Standard laser cells. Unlimited supply.",
   "damage": "DAMAGE ×{mult}",
   "shieldOnlyDrains": "SHIELD ONLY · DRAINS INTO YOURS",

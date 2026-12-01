@@ -115,6 +115,7 @@
   "damage3": "Damage ×{mult}. ",
   "damage4": "Damage {damage}. ",
   "consumableOneUnitPer": "Consumable: one unit per firing weapon.",
+  "consumableUnitsPer": "Consumable: {cost} units per firing weapon on every shot.",
   "equipAtTheBase": "Equip at the base or on a safe gate.",
   "total": "Total",
   "balanceAfter": "Balance after",
