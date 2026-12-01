@@ -83,6 +83,8 @@
   "maxPixelDensity": "Max pixel density",
   "antialiasing": "Antialiasing",
   "reloadsTheGame": "Reloads the game.",
+  "textureFiltering": "Texture filtering",
+  "textureFilteringHint": "Keeps surfaces seen at an angle sharp, like the station and gates. Higher is crisper and costs a little more on weak graphics cards.",
   "meshDetail": "Mesh detail",
   "backgroundLayers": "Background layers",
   "essential": "Essential",
