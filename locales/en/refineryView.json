@@ -42,5 +42,12 @@
   "tierElite": "Elite",
   "tierSystems": "Systems",
   "activeBoosts": "Active boosts",
-  "boostIdle": "Idle"
+  "boostIdle": "Idle",
+  "autoTitle": "Auto-refine",
+  "autoTag": "AUTO",
+  "autoOn": "Auto-refine is on",
+  "autoOnText": "New cargo is refined into {ore} as soon as it lands in your hold.",
+  "autoOffText": "Refine this ore automatically whenever your hold has the ingredients.",
+  "autoLocked": "Colonel supporter perk: refine automatically while you fly.",
+  "autoUnlock": "See perks"
 }

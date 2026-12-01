@@ -50,5 +50,6 @@
   "pulseBarrierActive": "Pulse Barrier active: you are invulnerable.",
   "atomicBombDetonated": "{count, plural, =0 {Atomic Bomb detonated: no enemies in range.} one {Atomic Bomb detonated: # enemy hit.} other {Atomic Bomb detonated: # enemies hit.}}",
   "noFireworkChargesBuy": "No fireworks: buy some in the Shop.",
-  "levelTooHigh": "{name} is only open to pilots up to level {max}."
+  "levelTooHigh": "{name} is only open to pilots up to level {max}.",
+  "autoRefineLocked": "Auto-refine is a Colonel supporter perk."
 }
