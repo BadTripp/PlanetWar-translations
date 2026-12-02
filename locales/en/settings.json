@@ -36,6 +36,8 @@
   "interfaceScale": "Interface scale",
   "sizeOfTheHud": "Size of the HUD and menus. Slide fully left for Automatic, which follows the window size.",
   "cameraZoom": "Camera zoom",
+  "shipSize": "Ship size",
+  "shipSizeHint": "Only changes how big your own ship is drawn. Hitbox, shots and what you see do not change.",
   "minimapGrid": "Minimap grid",
   "off": "Off",
   "grid": "Grid",

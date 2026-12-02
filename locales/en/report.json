@@ -20,5 +20,16 @@
   "sending": "Sending…",
   "writeAtLeastA": "Write at least a few words.",
   "notConnectedToThe": "Not connected to the server. Try again in a moment.",
-  "noAnswerFromThe": "No answer from the server. Try again."
+  "noAnswerFromThe": "No answer from the server. Try again.",
+  "player": "Player",
+  "reportAPilotForBehaviour": "Report a pilot",
+  "searchPilotName": "Pilot name",
+  "searchPilotPlaceholder": "Type at least 2 letters…",
+  "noPilotsFound": "No pilots found.",
+  "reportedPilot": "Reported pilot: {name}",
+  "reasonLabel": "Reason",
+  "reasonPlaceholder": "What did this pilot do? (cheating, abuse, spam…)",
+  "sendPlayerReport": "Send player report",
+  "choosePilotFirst": "Choose a pilot from the list first.",
+  "changePilot": "Change"
 }
