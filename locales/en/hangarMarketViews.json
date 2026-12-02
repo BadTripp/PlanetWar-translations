@@ -194,5 +194,8 @@
   "outfitOptions": "Build options",
   "fitBest": "Fit best",
   "fitBestTip": "Fit the strongest {kind} you own",
-  "plusAether": " + {ae} AE"
+  "plusAether": " + {ae} AE",
+  "roleAliens": "Aliens",
+  "rolePilots": "Pilots",
+  "roleDealsTakes": "deals {dealt} · takes {taken}"
 }

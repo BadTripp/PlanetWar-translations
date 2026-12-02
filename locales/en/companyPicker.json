@@ -7,5 +7,7 @@
   "chooseACompany": "Choose a company",
   "youFlyFor": "<span class=\"co-pledge\"><small>YOU FLY FOR</small><strong></strong></span>",
   "join": "Join {name}",
-  "join2": "Join"
+  "join2": "Join",
+  "closed": "Full for now",
+  "balanceNote": "Some companies are closed to new pilots for now to keep the three sides even. Pick one that is open: you can change company later from the Pilot screen, when the numbers allow it."
 }

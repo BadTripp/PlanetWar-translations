@@ -67,5 +67,7 @@
   "leaveSquad": "Leave squad",
   "companyChangeCost": "Costs {cost} Aether and halves your honor (you lose {honor}).",
   "companyChangeFree": "Your first company change is free and keeps all your honor. Later changes halve it.",
-  "companyChangeWait": "Available again in {days, plural, one {# day} other {# days}}."
+  "companyChangeWait": "Available again in {days, plural, one {# day} other {# days}}.",
+  "companyClosed": "Full for now",
+  "companyBalanceNote": "Companies marked Full for now have too many pilots. You can only move to a company with fewer pilots than yours."
 }
