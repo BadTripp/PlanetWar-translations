@@ -50,5 +50,7 @@
   "offline": "Offline",
   "independent": "Independent",
   "closeProfile": "Close",
-  "profileUnavailable": "The profile is not available right now."
+  "profileUnavailable": "The profile is not available right now.",
+  "clan": "Clan",
+  "yourClan": "Your clan"
 }

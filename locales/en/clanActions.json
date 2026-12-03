@@ -8,5 +8,7 @@
   "changeClanTax": "Change clan tax",
   "setTheTaxTo": "Set the tax to {value}%? It cannot change again for 24 hours and every member is notified.",
   "openClanRift": "Open clan rift",
-  "openWithCrFrom": "Open {name} with {rift} CR from the clan bank?"
+  "openWithCrFrom": "Open {name} with {rift} CR from the clan bank?",
+  "renameClan": "Rename clan",
+  "renameClanTo": "Rename the clan to [{tag}] {name} for {cost} CR?"
 }

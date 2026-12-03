@@ -118,5 +118,16 @@
   "requests": "Requests",
   "requestsLapse": "Requests lapse after {days} days. Accepting adds the pilot as a Member.",
   "foundedOn": "Founded {date}",
-  "historyKept": "the last {n} events are kept for every member, including those who join later"
+  "historyKept": "the last {n} events are kept for every member, including those who join later",
+  "settings": "Settings",
+  "renameYourClan": "Rename your clan",
+  "renameCr": "Rename \u00b7 {cost} CR",
+  "renameAgainIn": "You can rename it again in {wait} h",
+  "renameExplain": "Paid from your own credits. After a change, the next one is possible in {days} days. Every member is told.",
+  "clanProfile": "Clan profile",
+  "description": "DESCRIPTION",
+  "descriptionHint": "Tell pilots what your clan is about",
+  "pictureLink": "PICTURE LINK",
+  "saveProfile": "Save profile",
+  "pictureExplain": "Use a direct https link to a PNG, JPG or WEBP image up to 2 MB. Leave it empty to show the tag. Your clan members and pilots of your company can see the picture and description."
 }

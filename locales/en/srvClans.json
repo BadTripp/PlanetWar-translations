@@ -43,5 +43,12 @@
   "asksToJoinThe": "{name} (lv {level}) asks to join the clan.",
   "requestSentTo": "Request sent to [{tag}] {name}.",
   "thatRequestIsGone": "That request is no longer open.",
-  "requestDeclined": "[{tag}] {name} declined your request to join."
+  "requestDeclined": "[{tag}] {name} declined your request to join.",
+  "theClanCanBeRenamed": "The clan can be renamed once every 7 days ({wait} h left).",
+  "renamingAClanCosts": "Renaming a clan costs {cost} credits.",
+  "renamedTheClan": "{name} renamed the clan from {old} to {new}.",
+  "badPictureLink": "The picture link must be a plain https address.",
+  "waitBeforeEditingProfile": "Wait a minute before changing the clan profile again.",
+  "updatedTheProfile": "{name} updated the clan profile.",
+  "pictureNotLoaded": "The clan picture could not be loaded: use a direct link to a PNG, JPG or WEBP image up to 2 MB."
 }
