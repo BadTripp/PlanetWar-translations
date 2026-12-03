@@ -1,4 +1,10 @@
 {
+  "squadTitle": "Squad",
+  "squadTarget": "Leader's rift · wave {wave}",
+  "squadNoLeaderRift": "The squad leader has no open rift",
+  "squadNotOpen": "Not open",
+  "squadStatus": "{status, select, host {Runs it} in {In the run} yes {Can join} closed {Cannot join: rift not open} wave {Cannot join: different wave} full {Cannot join: run full} other {Cannot join}}",
+  "squadRule": "To join, open your own rift and be at the same wave as the leader's. Joining uses it up. Pilots already in a run can always return.",
   "dataCores": "Data cores",
   "riftKeys": "Rift keys",
   "more": "+{length} more",

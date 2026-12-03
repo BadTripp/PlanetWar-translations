@@ -6,6 +6,7 @@
   "riftFull": "{name} · {host}'s run · Full {pilots}/{cap}",
   "riftWait": "{name} · Paused · Wait for {host}",
   "riftLocked": "{name} · Squad uses the leader's rift",
+  "riftWaveMismatch": "{name} · {host}'s run at wave {wave} · Yours is at wave {mine}",
   "riftOpenOwn": "→ {name} · Start your run",
   "riftFullReserved": "{name} · {host}'s run · Full: last place kept for {host}"
 }
