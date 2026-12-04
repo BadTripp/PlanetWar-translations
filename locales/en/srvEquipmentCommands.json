@@ -17,5 +17,6 @@
   "outfitWorn": "Build \"{name}\" fitted.",
   "outfitWornMissing": "Build \"{name}\" fitted. {missing, plural, one {# module is} other {# modules are}} no longer available.",
   "bestAlready": "Already the strongest fit.",
-  "bestFitted": "Best modules fitted ({count, plural, one {# change} other {# changes}})."
+  "bestFitted": "Best modules fitted ({count, plural, one {# change} other {# changes}}).",
+  "repairBeforeChangingShip": "Repair your ship before changing it."
 }
