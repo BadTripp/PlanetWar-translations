@@ -48,7 +48,7 @@
   "industrialOverdrive.details.0": "Resource node extraction speed +50%",
   "industrialOverdrive.details.1": "Collects loot and wrecks within 450 automatically",
   "industrialOverdrive.details.2": "Lasts 30 s",
-  "industrialOverdrive.details.3": "Passive: cargo hold +20%",
+  "industrialOverdrive.details.3": "Passive: cargo +50%; courier loads free, insured, +15% for your company; escorted couriers take −30% damage",
   "bastionMode.name": "Bastion Mode",
   "bastionMode.short": "BASTION",
   "bastionMode.summary": "Hexagonal armour: shrug off damage and draw aliens away from your squad.",
