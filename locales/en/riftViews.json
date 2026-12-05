@@ -104,5 +104,6 @@
   "paid": "Paid",
   "pending": "Pending",
   "finalWave": "Final · {wave}",
-  "onClear": "On clear"
+  "onClear": "On clear",
+  "guestShareNote": "Squad guests are paid like the host, if they deal their share of the damage."
 }

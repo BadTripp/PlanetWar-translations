@@ -123,5 +123,10 @@
   "levelStep": "Level {level}",
   "prevLevel": "Previous level",
   "nextLevel": "Next level",
-  "youAreHere": "you are here"
+  "youAreHere": "you are here",
+  "refreshFor": "Refresh · {cost} CR",
+  "noRefreshes": "No refreshes left",
+  "refreshesLeft": "{left} of {max} refreshes left",
+  "refreshTitle": "Refresh quest",
+  "refreshConfirm": "Pay {cost} CR to swap this quest for a different one? Its progress will be lost."
 }

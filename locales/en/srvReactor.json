@@ -35,5 +35,8 @@
   "crateFull": "No free modifier slot.",
   "courierAway": "The courier is away. Wait for it to come back.",
   "courierReturning": "This courier is flying back empty and cannot be damaged.",
-  "courierRoom": "The courier has room for {room} units."
+  "courierRoom": "The courier has room for {room} units.",
+  "loadOnCourier": "The base takes no ore: load it on a courier.",
+  "courierInFrontier": "Your company's courier is crossing the Frontier in {sector}. Escort it!",
+  "enemyCourierInFrontier": "An enemy courier has entered {sector}."
 }

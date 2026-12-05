@@ -1,0 +1,19 @@
+{
+  "wave": "Wave",
+  "waveOf": "Wave {wave} of {total}",
+  "aliensLeft": "{n, plural, one {alien left} other {aliens left}}",
+  "noEscape": "No escape",
+  "waveCleared": "Wave {wave} cleared",
+  "waveReady": "Wave {wave} ready",
+  "choosePortal": "Choose a portal",
+  "leftPortal": "Left portal",
+  "rightPortal": "Right portal",
+  "leave": "Leave",
+  "continue": "Wave {wave}",
+  "rewardAt": "Reward at wave {wave}",
+  "checkpoint": "Checkpoint reached",
+  "finalWave": "Final wave",
+  "lives": "{n, plural, one {# life left} other {# lives left}}",
+  "hide": "Hide tracker",
+  "show": "Show rift tracker"
+}

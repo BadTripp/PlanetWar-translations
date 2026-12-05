@@ -3,6 +3,7 @@
   "maximumUavs": "Maximum {MAX_DRONES} UAVs.",
   "onlyOneLauncherPer": "Only one launcher per ship.",
   "onlyOneSlotExpander": "Only one slot expander per ship.",
+  "onlyOneRepairRobot": "Only one repair robot per ship.",
   "noFreeExtraSlot": "No free extra slot ({length}/{cap}).",
   "noFreeShipSlot": "No free ship slot ({length}/{max}).",
   "noFreeSlotShip": "No free slot: ship {length}/{max}, drones {length2}/{h}.",

@@ -5,5 +5,7 @@
   "missionAccepted": "Mission accepted: {name}",
   "grado": "{name} rank {r}.",
   "notEnoughCredits": "Not enough credits.",
-  "pilotSheetAzzeratoDischi": "Research reset: {back} data cores refunded."
+  "pilotSheetAzzeratoDischi": "Research reset: {back} data cores refunded.",
+  "noRefreshesLeft": "No refreshes left for now.",
+  "questRefreshed": "Quest refreshed."
 }
