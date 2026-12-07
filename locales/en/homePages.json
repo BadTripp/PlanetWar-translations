@@ -18,7 +18,6 @@
   "n03Factions": "03 · Factions",
   "chooseYourCompany": "Choose your company",
   "threeCompaniesThreeHome": "Three companies. Three home sectors. One galaxy.",
-  "n04Archive": "04 · Archive",
   "pilotWiki": "Pilot wiki",
   "yourGuideToThe": "Your guide to the ships, sectors and systems of Planet War.",
   "filterByRegion": "Filter by region",
@@ -54,5 +53,9 @@
   "territory": "Territory",
   "flyFor": "Fly for {name} {ICON_ARROW}",
   "boss": "Boss",
-  "galaxyMapOfSectors": "Galaxy map of {n, plural, one {# sector} other {# sectors}}"
+  "galaxyMapOfSectors": "Galaxy map of {n, plural, one {# sector} other {# sectors}}",
+  "theRoadAhead": "The road ahead",
+  "whatYouCanPlay": "What you can play today, what we are building and what comes next.",
+  "n04Archive": "04 · Archive",
+  "n05Roadmap": "05 · Roadmap"
 }

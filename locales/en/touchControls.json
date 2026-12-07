@@ -6,5 +6,16 @@
   "collectEverythingNearby": "Collect everything nearby",
   "attack": "Attack",
   "attack2": "<span class=\"tc-aimring\" aria-hidden=\"true\"></span><span class=\"tc-face\">{attack}<span class=\"tc-label\">ATTACK</span></span>",
-  "aim": "AIM"
+  "aim": "AIM",
+  "switchAutoTarget": "Switch auto-targeting between aliens and pilots",
+  "nextTarget": "Next target",
+  "quickMenu": "Chat, squad and ship",
+  "chat": "Chat",
+  "squad": "Squad",
+  "missions": "Missions",
+  "pilot": "Pilot",
+  "configuration": "Configuration",
+  "autoTarget": "Auto target",
+  "aliens": "Aliens",
+  "pilots": "Pilots"
 }

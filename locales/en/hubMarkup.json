@@ -4,5 +4,10 @@
   "sections": "Sections",
   "reportBug": "<i>✎</i><span>Report bug / feedback</span>",
   "settingsEsc": "<i>⚙</i><span>Settings</span><kbd>Esc</kbd>",
-  "menu": "Menu"
+  "menu": "Menu",
+  "railShip": "Ship",
+  "railShop": "Shop",
+  "railMissions": "Missions",
+  "railMap": "Map",
+  "railMore": "More"
 }

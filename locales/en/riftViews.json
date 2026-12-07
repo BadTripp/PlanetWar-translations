@@ -105,5 +105,7 @@
   "pending": "Pending",
   "finalWave": "Final · {wave}",
   "onClear": "On clear",
+  "dailyClearsLeft": "{left, plural, one {# clear left today} other {# clears left today}}",
+  "dailyLimitReached": "Daily limit reached — come back tomorrow.",
   "guestShareNote": "Squad guests are paid like the host, if they deal their share of the damage."
 }

@@ -31,5 +31,7 @@
   "perfDraws": "Draw calls",
   "perfEntities": "Entities · particles",
   "perfResolution": "Resolution",
-  "perfNa": "n/a"
+  "perfNa": "n/a",
+  "autoTargetPilots": "Auto-targeting: enemy pilots",
+  "autoTargetAliens": "Auto-targeting: aliens"
 }

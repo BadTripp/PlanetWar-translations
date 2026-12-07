@@ -9,5 +9,6 @@
   "onTheHotbar": "On the hotbar",
   "slot2": "{key} → slot {i}",
   "tapToUse": "Tap to use · hold to place on a slot",
-  "clickToUse": "Click to use · drag onto a slot"
+  "clickToUse": "Click to use · drag onto a slot",
+  "changeKey": "Key: {key}"
 }

@@ -17,5 +17,8 @@
   "isIn": "{name} is in {name2}",
   "wavesSurvived": "{length, plural, one {# wave} other {# waves}} survived",
   "previewCleared": "[preview] {name} cleared",
-  "clanRequestReceived": "New clan join request"
+  "clanRequestReceived": "New clan join request",
+  "pressAKey": "Press a key… (Del = none)",
+  "keysSwapped": "Keys swapped between slot {a} and slot {b}",
+  "keyReserved": "That key is reserved"
 }

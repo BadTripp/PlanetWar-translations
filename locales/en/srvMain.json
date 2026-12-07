@@ -14,5 +14,6 @@
   "finishOwnRiftFirst": "You can finish your own {rift}. Once you leave it, the squad uses {name}'s rift.",
   "leadLockedDuringRift": "You cannot hand over the lead while your squad is inside your rift.",
   "squadRiftResumeFromPortal": "The {rift} run was interrupted. Enter again from the portal in your company's X-1 sector.",
-  "guestRiftTicket": "Joining {rift} costs a rift key, or {aether} Aether without keys."
+  "guestRiftTicket": "Joining {rift} costs a rift key, or {aether} Aether without keys.",
+  "riftDailyLimit": "You've already cleared {name} {dailyCap} times today. It reopens tomorrow."
 }

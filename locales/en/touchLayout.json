@@ -11,5 +11,6 @@
   "reset": "Reset",
   "done": "Done",
   "buttonsBackInTheir": "Buttons back in their default places.",
-  "across": "{hit}: {innerWidth}% across, {innerHeight}% down."
+  "across": "{hit}: {innerWidth}% across, {innerHeight}% down.",
+  "autoTarget": "Alien / pilot targeting"
 }

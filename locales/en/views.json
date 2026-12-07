@@ -69,5 +69,10 @@
   "companyChangeFree": "Your first company change is free and keeps all your honor. Later changes halve it.",
   "companyChangeWait": "Available again in {days, plural, one {# day} other {# days}}.",
   "companyClosed": "Full for now",
-  "companyBalanceNote": "Companies marked Full for now have too many pilots. You can only move to a company with fewer pilots than yours."
+  "companyBalanceNote": "Companies marked Full for now have too many pilots. You can only move to a company with fewer pilots than yours.",
+  "changeName": "Change name",
+  "newName": "New pilot name",
+  "nameChangeFree": "Your first change is free. Then one change every {days} days.",
+  "nameChangeCost": "Costs {cost} Aether. One change every {days} days.",
+  "nameChangeWait": "Available again in {days} d."
 }

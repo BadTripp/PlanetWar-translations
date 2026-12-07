@@ -197,5 +197,7 @@
   "plusAether": " + {ae} AE",
   "roleAliens": "Aliens",
   "rolePilots": "Pilots",
-  "roleDealsTakes": "deals {dealt} · takes {taken}"
+  "roleDealsTakes": "deals {dealt} · takes {taken}",
+  "cargoHold": "Cargo hold",
+  "cargoOverBy": "your ore is {over} over"
 }

@@ -49,5 +49,6 @@
   "autoOnText": "New cargo is refined into {ore} as soon as it lands in your hold.",
   "autoOffText": "Refine this ore automatically whenever your hold has the ingredients.",
   "autoLocked": "Colonel supporter perk: refine automatically while you fly.",
-  "autoUnlock": "See perks"
+  "autoUnlock": "See perks",
+  "overloaded": "Hold overloaded by {over}. Your ore is safe, but you cannot collect or mine more: refine, apply or dump ore, or fly a ship with a larger hold."
 }

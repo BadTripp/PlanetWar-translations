@@ -7,5 +7,10 @@
   "buyAHangar": "Buy a hangar",
   "aetherInTheShop": "{hp} Aether in the Shop, then keep both ships.",
   "youAlreadyOwnEvery": "You already own every hangar.",
-  "allHangarsInUse": "{slots, plural, one {Your # hangar is} other {Your # hangars are}} all in use. Choose what to do:"
+  "allHangarsInUse": "{slots, plural, one {Your # hangar is} other {Your # hangars are}} all in use. Choose what to do:",
+  "cargoWillNotFit": "Cargo will not fit",
+  "cargoOverText": "You carry {used} ore, this hold takes {cap}. Nothing is lost, but while you are {over} over you cannot collect or mine ore.",
+  "cargoOverHelp": "To make room, refine, apply or dump ore in the Refinery.",
+  "openRefinery": "Open Refinery",
+  "switchAnyway": "Switch anyway"
 }

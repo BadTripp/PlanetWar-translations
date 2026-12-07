@@ -1,0 +1,13 @@
+{
+  "guest": "Sign in with an account to change your name.",
+  "muted": "You cannot change your name while muted.",
+  "notSafe": "Change your name from a safe zone, out of combat.",
+  "cooldown": "You can change your name again in {days} d.",
+  "reserved": "That name is reserved.",
+  "invalid": "Use at least {min} letters or numbers.",
+  "same": "That is already your name.",
+  "taken": "That name is already taken.",
+  "notEnoughAether": "You need {cost} Aether to change your name.",
+  "failed": "The name could not be changed. Try again later.",
+  "done": "You are now known as {name}."
+}
