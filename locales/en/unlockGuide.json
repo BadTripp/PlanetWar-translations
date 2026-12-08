@@ -25,7 +25,7 @@
   "equipment": "Equipment",
   "loadoutTheCentreShows": "Loadout: the centre shows your slots, the right side your inventory. Click an item to fit it, click a fitted one to take it off.",
   "rightClickAnItemPress": "Right-click an item (press and hold on touch) to repair or sell it. Equipment only changes in a safe zone.",
-  "dronesAddSlotsUpgrade": "Drones add slots, Upgrade makes lasers and shields stronger.",
+  "dronesAddSlots": "Drones add slots for more lasers and generators.",
   "refinery": "Refinery",
   "oreFromDestroyedAliens": "Ore from destroyed aliens goes into your cargo. Refine it into better materials here.",
   "boostAppliesAMaterial": "Boost applies a material to a weapon or shield for a temporary bonus.",

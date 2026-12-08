@@ -10,7 +10,7 @@
   "daily.wave.name": "Rift incursion",
   "daily.wave.desc": "Clear {count} waves inside any rift, alone or with your squad or clan.",
   "daily.pvp.name": "Enemy contact",
-  "daily.pvp.desc": "Destroy {count} enemy-company pilots.",
+  "daily.pvp.desc": "Destroy {count} enemy-company pilots. The same pilot counts once every 15 minutes.",
   "weekly.kill.name": "Extermination · {alien}",
   "weekly.kill.desc": "Destroy {count} {alien} in any sector.",
   "weekly.sweep.name": "Long patrol",
@@ -26,5 +26,17 @@
   "weekly.wave.name": "Rift campaign",
   "weekly.wave.desc": "Clear {count} waves inside any rift, alone or with your squad or clan.",
   "weekly.pvp.name": "Front line",
-  "weekly.pvp.desc": "Destroy {count} enemy-company pilots."
+  "weekly.pvp.desc": "Destroy {count} enemy-company pilots. The same pilot counts once every 15 minutes.",
+  "pvp.zone": "Destroy {count} enemy-company pilots.",
+  "pvp.flagship": "Destroy {count} enemy pilots flying a Stiletto or a Sovereign.",
+  "pvp.ships": "Destroy {count} enemy pilots flying one of these ships: {list} or {last}.",
+  "pvp.ship": "Destroy {count} enemy pilots flying a {ship}.",
+  "pvp.hull": "Destroy {count} enemy pilots while you are flying a {ship}.",
+  "pvp.bomb": "Destroy {count} enemy pilots within 15 seconds of hitting them with your Atomic Bomb.",
+  "pvp.where.any": "Any sector counts.",
+  "pvp.where.home": "Only your company sectors count.",
+  "pvp.where.enemy": "Only enemy company sectors count.",
+  "pvp.where.frontier": "Only Frontier and Abyss sectors count.",
+  "pvp.where.sector": "Only the enemy x-{sector} sectors count ({maps}).",
+  "pvp.repeat": "The same pilot counts once every 15 minutes."
 }

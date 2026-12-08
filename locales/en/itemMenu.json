@@ -1,6 +1,5 @@
 {
   "cr": "CR",
-  "cr2": " + {upgrades} CR",
   "click": "Click",
   "needMore": "Need {aether} more {CURRENCY_TAG}",
   "wearLowersTheSale": "Wear lowers the sale price by up to 50%.",
