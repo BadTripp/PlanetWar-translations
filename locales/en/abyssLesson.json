@@ -1,13 +1,13 @@
 {
   "kicker": "SECTOR LESSON · THE ABYSS",
   "dangerTitle": "The Abyss is dangerous",
-  "dangerText": "Aliens here are Infected: much stronger, but they pay much more. There are no safe zones, not even at the gates. When you arrive you have a few seconds before they notice you, unless you open fire.",
+  "dangerText": "Aliens here are Infected. They're a lot stronger and pay a lot more. No safe zones, even at the gates. You get a few seconds after arriving before they notice you, unless you shoot first.",
   "packsTitle": "Nests and stalkers",
-  "packsText": "Aliens live in nests: hit one and the whole nest attacks. Stalkers roam the sector and keep chasing you, and fighting draws them in. Keep moving and take one nest at a time.",
+  "packsText": "Aliens live in nests. Hit one and the whole nest comes for you. Stalkers wander the sector and chase you, and a fight pulls them in. Keep moving and take one nest at a time.",
   "lootTitle": "Extract your loot",
-  "lootText": "Every kill also fills your expedition loot. Leave the Abyss through a gate to bank it. If your ship is destroyed, the loot is lost.",
+  "lootText": "Every kill adds to your expedition loot. Leave through a gate to bank it. If your ship dies, you lose it.",
   "squadTitle": "Hunt as a squad",
-  "squadText": "Hunting in a squad earns each of you more than hunting alone, but only pilots who really fight count. Invite pilots from the Squad window.",
+  "squadText": "Squads earn more per pilot than solo hunting, but only pilots who really fight count. Invite people from the Squad window.",
   "next": "Next",
   "gotIt": "Got it"
 }

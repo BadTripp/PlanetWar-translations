@@ -1,4 +1,8 @@
 {
   "void-breach.name": "Void Breach",
-  "void-breach.desc": "A tear in space opens every night. Survive wave after wave of aliens, and watch out for the other companies."
+  "void-breach.desc": "A tear in space opens every night. Survive wave after wave of aliens, and watch out for the other companies.",
+  "warden-trial.name": "Warden Trial",
+  "warden-trial.desc": "A lone Warden guards the arena and never stops casting. Read the markers, dodge every pattern and bring it down together: everyone who hits it is rewarded.",
+  "stranded-sleigh.name": "Stranded Sleigh",
+  "stranded-sleigh.desc": "Santa's sleigh is stranded in each company's Frontier sector. Tag it to hook a rope, fly ahead to pull and tow it home to the base: the more pilots pull, the faster it goes."
 }

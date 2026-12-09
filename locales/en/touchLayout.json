@@ -12,5 +12,10 @@
   "done": "Done",
   "buttonsBackInTheir": "Buttons back in their default places.",
   "across": "{hit}: {innerWidth}% across, {innerHeight}% down.",
-  "autoTarget": "Alien / pilot targeting"
+  "autoTarget": "Alien / pilot targeting",
+  "addButton": "Add button",
+  "removeButton": "Remove",
+  "pickItem": "Choose the item for the new button.",
+  "buttonAdded": "{name} button added. Drag it where you like.",
+  "buttonRemoved": "Button removed."
 }

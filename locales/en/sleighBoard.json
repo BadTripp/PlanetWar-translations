@@ -1,0 +1,11 @@
+{
+  "title": "Santa's sleighs",
+  "first": "home first!",
+  "home": "home",
+  "stalled": "out of power",
+  "pulling": "{count} pulling",
+  "tagMending": "Recharging…",
+  "tagOut": "Out of power: recharging…",
+  "fold": "Fold or unfold the sleigh progress",
+  "idle": "nobody pulling"
+}

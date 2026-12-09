@@ -16,5 +16,8 @@
   "bonusWhy": "{name} win",
   "bonusHere": "Alien rewards bonus: active in this sector",
   "bonusBuff": "Company bonus",
-  "bonusAway": "Alien rewards bonus: only in your company's sectors"
+  "bonusAway": "Alien rewards bonus: only in your company's sectors",
+  "phase": "Phase {phase}",
+  "bossHp": "Boss {hp}%",
+  "bossWaiting": "Boss arriving"
 }

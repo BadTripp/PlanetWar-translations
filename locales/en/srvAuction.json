@@ -6,6 +6,7 @@
   "noFreeHangarBuy": "No free hangar: buy a hangar in the Shop before bidding on a ship.",
   "notEnoughCredits": "Not enough credits.",
   "uavAuctionRefundedMaximum": "UAV auction refunded: maximum {MAX_DRONES} owned.",
+  "uavBidCancelledMaximum": "UAV bid cancelled ({lot}): you reached the maximum of {MAX_DRONES} UAVs, {amount, number} CR refunded.",
   "auctionRefundedShipAlready": "{l} auction refunded: ship already owned or no free hangar.",
   "auctionWonDeliveredTo": "Auction won: {l} delivered to your hangar.",
   "minimumBid": "Minimum bid: {min, number} CR.",

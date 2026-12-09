@@ -1,0 +1,12 @@
+{
+  "appears": "{event}: the boss has appeared. It only casts skill shots, so watch the markers on the ground and keep moving.",
+  "countdown": "{event}: the boss arrives in {seconds} seconds. Get ready.",
+  "phase": "{event}: the boss grows stronger and learns new patterns.",
+  "enraged": "{event}: the boss is enraged. It is faster and hits harder.",
+  "defeated": "{event}: the boss has been defeated. {pilots, plural, one {# pilot is} other {# pilots are}} being rewarded.",
+  "escaped": "{event}: the boss flew away. Nobody defeated it in time.",
+  "closing": "{event} closes in {seconds} seconds. Collect your bonus boxes.",
+  "reward": "{event}: you helped defeat the boss. +{credits} credits, +{xp} XP, +{aether} Aether.",
+  "boxes": "{n, plural, one {# bonus box} other {# bonus boxes}} dropped near the wreck for you. They are yours for {seconds} seconds.",
+  "noPvp": "Everyone fights the boss together here: pilots cannot attack each other."
+}
