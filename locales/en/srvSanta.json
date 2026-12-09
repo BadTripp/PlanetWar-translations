@@ -1,0 +1,9 @@
+{
+  "flyby": "A sleigh is crossing the far sky.",
+  "spotted": "Santa Claus has been spotted in {map}! Catch him before he gets away: he drops Santa hats full of prizes.",
+  "moved": "Santa Claus just jumped to {map}! Keep chasing him.",
+  "escaped": "Santa Claus got away. See you next time!",
+  "caughtBy": "Santa Claus has been caught in {map}! {name} landed the hardest hits. His Santa hats are scattered all around: grab them!",
+  "caught": "Santa Claus has been caught in {map}! His Santa hats are scattered all around: grab them!",
+  "share": "Santa's gift for your hits ({percent}% of the damage): {credits} credits and {aether} AE."
+}

@@ -12,6 +12,7 @@
   "salvage": "SALVAGE",
   "lostCargo": "LOST CARGO",
   "supplyCache": "SUPPLY CACHE",
+  "santaGift": "SANTA HAT GIFT",
   "boss": "BOSS · ",
   "gateCharging": "GATE CHARGING · {name}",
   "tapToJumpTo": "TAP TO JUMP TO {name}",
