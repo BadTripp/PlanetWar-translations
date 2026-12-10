@@ -51,5 +51,8 @@
   "atomicBombDetonated": "{count, plural, =0 {Atomic Bomb detonated: no enemies in range.} one {Atomic Bomb detonated: # enemy hit.} other {Atomic Bomb detonated: # enemies hit.}}",
   "noFireworkChargesBuy": "No fireworks: buy some in the Shop.",
   "levelTooHigh": "{name} is only open to pilots up to level {max}.",
-  "autoRefineLocked": "Auto-refine is a Colonel supporter perk."
+  "autoRefineLocked": "Auto-refine is a Colonel supporter perk.",
+  "youDestroyedFarBelow": "You destroyed {name}: no honor, the pilot is far below your level.",
+  "pvpFreeRepair": "No repair costs: the pilot who destroyed you was far above your level or had just destroyed you.",
+  "pvpReducedRepair": "Repair costs cut by {pct}%: the pilot who destroyed you is above your level."
 }

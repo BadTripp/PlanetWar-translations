@@ -6,6 +6,7 @@
   "expired": "This code has expired.",
   "usedUp": "This code has reached its use limit.",
   "already": "You already redeemed this code.",
+  "levelTooHigh": "This code can only be redeemed up to level {level}.",
   "unavailable": "Codes are unavailable right now. Try again in a moment.",
   "title": "Code redeemed",
   "redeemed": "Code {code} redeemed: {text}"

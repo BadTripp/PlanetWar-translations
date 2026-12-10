@@ -1,4 +1,5 @@
 {
   "expeditionLost": "Your ship was destroyed: expedition loot lost ({xp, number} XP · {credits, number} CR · {aether, number} Aether).",
-  "squadBonus": "Abyss squad: {n} pilots fighting together, +{pct}% rewards for each of you."
+  "squadBonus": "Abyss squad: {n} pilots fighting together, +{pct}% rewards for each of you.",
+  "pack": "Abyss pack ×{n}: {n} pilots on this alien, it has +{hp}% health and deals +{dmg}% damage."
 }

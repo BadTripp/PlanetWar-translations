@@ -74,5 +74,11 @@
   "newName": "New pilot name",
   "nameChangeFree": "Your first change is free. Then one change every {days} days.",
   "nameChangeCost": "Costs {cost} Aether. One change every {days} days.",
-  "nameChangeWait": "Available again in {days} d."
+  "nameChangeWait": "Available again in {days} d.",
+  "rankNightly": "Ranks from here on go to the best active pilots. Next assignment at {time}.",
+  "rankCompanyPlace": "{name} goes to the top pilots of each company. Next assignment at {time}.",
+  "rankPveHalf": "PvE score",
+  "rankPveHalfHint": "experience, level, aliens, missions",
+  "rankPvpHalf": "PvP score",
+  "rankPvpHalfHint": "honor; both halves weigh the same"
 }

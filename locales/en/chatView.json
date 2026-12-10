@@ -52,5 +52,6 @@
   "closeProfile": "Close",
   "profileUnavailable": "The profile is not available right now.",
   "clan": "Clan",
-  "yourClan": "Your clan"
+  "yourClan": "Your clan",
+  "newSupreme": "{name} is the new Supreme Commander of {company}"
 }

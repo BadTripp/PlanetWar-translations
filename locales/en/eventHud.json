@@ -19,5 +19,6 @@
   "bonusAway": "Alien rewards bonus: only in your company's sectors",
   "phase": "Phase {phase}",
   "bossHp": "Boss {hp}%",
-  "bossWaiting": "Boss arriving"
+  "bossWaiting": "Boss arriving",
+  "bonusAuto": "Catch-up bonus"
 }

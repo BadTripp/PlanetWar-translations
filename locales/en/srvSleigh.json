@@ -9,5 +9,11 @@
   "firstHome": "{name} is home first. Its company gets a reward bonus.",
   "home": "{name} is home and has vanished into the base.",
   "open": "Santa Claus needs you! His sleigh has broken down and is stranded in the Frontier: Helix in {helix}, Terra in {terra}, Solis in {solis}. Escort it all the way to your company's base at X-1 and protect it on the way. He will surely know how to reward you!",
-  "over": "The sleigh event is over."
+  "over": "The sleigh event is over.",
+  "roundWon": "{name} is home first and wins round {round}. Rounds won: {score}. The other sleighs can still get home for their boxes.",
+  "nextRound": "Every sleigh is home. Round {round} starts in {seconds} seconds: the sleighs go back to the Frontier.",
+  "extraRound": "Every sleigh is home and the rounds are tied: round {round} decides it, in {seconds} seconds. The sleighs go back to the Frontier.",
+  "matchWon": "{name} wins the sleigh race ({score}). Its company gets a reward bonus.",
+  "timeUp": "Time is up: {name} was closest to home and takes round {round}.",
+  "roundClosed": "Round {round} is closed: {name} was closest to home and takes it."
 }

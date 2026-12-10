@@ -7,5 +7,14 @@
   "tagMending": "Recharging…",
   "tagOut": "Out of power: recharging…",
   "fold": "Fold or unfold the sleigh progress",
-  "idle": "nobody pulling"
+  "idle": "nobody pulling",
+  "round": "Round {round}/{rounds}",
+  "extra": "Deciding round",
+  "nextIn": "Next round in {seconds}s",
+  "champion": "wins the race!",
+  "tagTow": "{count} pulling · speed {pct}%",
+  "tagMax": "top speed",
+  "arrow": "Your sleigh",
+  "towButton": "Tow",
+  "towStop": "Stop towing"
 }

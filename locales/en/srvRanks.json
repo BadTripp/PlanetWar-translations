@@ -1,0 +1,5 @@
+{
+  "promoted": "Nightly ranks: you have been promoted to {name}.",
+  "demoted": "Nightly ranks: other pilots overtook you, your rank is now {name}.",
+  "demotedLearning": "Nightly ranks: other pilots overtook you, your rank now follows your rank points."
+}
