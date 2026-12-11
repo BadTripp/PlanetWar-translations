@@ -1,4 +1,9 @@
 {
   "slot": "Slot {i}: {key}",
-  "changeItemInSlot": "Change item in slot {i}"
+  "changeItemInSlot": "Change item in slot {i}",
+  "buyPack": "Buy {pack} {name} · {price}",
+  "ammoBtn": "Ammo",
+  "ammoOpen": "Buy ammo",
+  "ammoTitle": "Ammo",
+  "ammoClose": "Close"
 }

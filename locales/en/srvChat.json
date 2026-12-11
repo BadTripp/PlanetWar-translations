@@ -8,6 +8,6 @@
   "mutedFor": "You are muted in chat for another {minutes, plural, one {# minute} other {# minutes}}. Squad chat still works.",
   "restartSoon": "The server will restart in {minutes, plural, one {# minute} other {# minutes}}. Return to a portal or a base before then.",
   "restartIn30": "30 seconds until the server restarts.",
-  "restartCancelled": "The restart has been cancelled. You can keep playing.",
+  "restartCancelled": "Restart cancelled. Keep playing.",
   "joinAClanBefore": "Join a clan before using clan chat."
 }

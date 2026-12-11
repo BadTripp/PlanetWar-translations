@@ -5,9 +5,9 @@
   "formYourSquad": "Form your squad",
   "everyPilotNeedsLevel": "Pilots must be level {minLevel}+ and in your squad to join. Invite from the Squad window or click a name in chat. Up to {maxPilots} fit inside.",
   "enterTogether": "Enter together",
-  "thePortalIsIn": "The portal sits in your company's X-1 sector. In a squad, everyone uses the leader's Crown. The leader goes in first, and squad mates then see a portal with the leader's name. They can join if their own Crown is open and on the same wave, and it gets used up. To use yours, leave the squad or ask to lead.",
+  "thePortalIsIn": "Find the portal in your company's X-1 sector. In a squad everyone uses the leader's Crown: the leader enters first, and squad mates then see a portal with the leader's name. They can join if their own Crown is open and at the same wave, which uses it up. To use your own, leave the squad or ask to become leader.",
   "wavesLivesAndRewards": "Waves, lives and rewards",
-  "betweenWavesTheLeft": "Between waves, take the left portal to leave (progress is kept) or the right one to start the next wave. Once a wave starts, nobody can leave. The squad shares {lives} lives. You're paid in parts at checkpoints and at the end, and the final payout needs {need} waves cleared.",
+  "betweenWavesTheLeft": "Between waves the left portal lets you leave (progress is kept) and the right one starts the next wave. Once a wave begins, nobody can leave. The squad shares {lives} lives. Pay comes in parts at checkpoints and at the end, and the final payout needs {need} waves cleared.",
   "next": "Next",
   "gotIt": "Got it"
 }

@@ -1,5 +1,5 @@
 {
-  "nameMissingOrAmbiguous": "Name missing or ambiguous: select the player on the map.",
+  "nameMissingOrAmbiguous": "Couldn't tell who you mean. Select the player on the map.",
   "thatPlayerIsAlready": "That player is already in a group.",
   "onlyTheGroupLeader": "Only the group leader can invite.",
   "groupFull88": "Group full (8/8).",

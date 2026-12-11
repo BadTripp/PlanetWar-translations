@@ -16,9 +16,13 @@
   "bonusWhy": "{name} win",
   "bonusHere": "Alien rewards bonus: active in this sector",
   "bonusBuff": "Company bonus",
-  "bonusAway": "Alien rewards bonus: only in your company's sectors",
+  "bonusAway": "Alien rewards get the bonus only in your company's sectors",
   "phase": "Phase {phase}",
   "bossHp": "Boss {hp}%",
   "bossWaiting": "Boss arriving",
-  "bonusAuto": "Catch-up bonus"
+  "bonusAuto": "Catch-up bonus",
+  "bonusClose": "Shrink buffs (they open again when a new one starts)",
+  "bonusMove": "Drag to move · double-click to reset",
+  "bonusTotal": "Total bonus",
+  "bonusOpen": "Show buffs"
 }

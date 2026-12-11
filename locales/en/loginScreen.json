@@ -25,7 +25,7 @@
   "discord": "Discord",
   "steamCancelled": "Steam sign-in was cancelled.",
   "steamFailed": "Steam sign-in did not work. Try again.",
-  "nameTaken": "That pilot name is already taken. Choose another one.",
+  "nameTaken": "That pilot name is taken. Try another.",
   "nameInvalid": "That name can't be used. Use at least one letter or number.",
   "nameReserved": "That name is reserved. Choose another one.",
   "nameCheckFailed": "Couldn't check the name. Try again in a moment.",

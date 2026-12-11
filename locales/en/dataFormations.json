@@ -2,15 +2,15 @@
   "escort.name": "Escort",
   "escort.desc": "Drones trail behind the ship.",
   "wedge.name": "Wedge",
-  "wedge.desc": "A V ahead of the ship: sharper guns, thinner shields.",
+  "wedge.desc": "A V in front of the ship. Stronger guns, weaker shields.",
   "bulwark.name": "Bulwark",
-  "bulwark.desc": "A wall of drones in front: tougher shields, slower.",
+  "bulwark.desc": "A drone wall in front. Shields get tougher and you get slower.",
   "diamond.name": "Diamond",
   "diamond.desc": "A balanced diamond around the ship.",
   "orbit.name": "Orbit",
-  "orbit.desc": "Drones circle the ship, reinforcing shields and thrust.",
+  "orbit.desc": "Your drones orbit the ship. Shields and thrust get a boost.",
   "helix.name": "Helix",
   "helix.desc": "Two counter-rotating rings: heavy damage, lighter hull.",
   "pulse.name": "Pulse",
-  "pulse.desc": "A breathing ring: fast and sharp, shields suffer."
+  "pulse.desc": "A pulsing ring. You get speed and punch, and shields suffer."
 }

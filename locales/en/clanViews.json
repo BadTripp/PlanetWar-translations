@@ -6,7 +6,7 @@
   "name": "NAME",
   "n324Characters": "3-24 characters",
   "tag": "TAG",
-  "toJoinAnExisting": "To join an existing clan, ask one of its officers for an invite: it appears here.",
+  "toJoinAnExisting": "To join an existing clan, ask one of its officers for an invite. It shows up here.",
   "levelMembersBank": "<span><b>{lv}</b><small>LEVEL</small></span><span><b>{length}<i>/{cap}</i></b><small>MEMBERS</small></span><span><b>{bank}</b><small>BANK CR</small></span><span><b>{tax}%</b><small>TAX</small></span><span><b>{kills}</b><small>PVP KILLS</small></span>",
   "membersOnline": "Members · {length} online",
   "bankRifts": "Bank & rifts",

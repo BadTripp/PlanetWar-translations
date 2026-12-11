@@ -28,5 +28,6 @@
   "level": "Level {need}+",
   "largeSector": "Large sector",
   "abyssRules": "Abyss rules",
-  "abyssRulesText": "Tougher aliens, bigger rewards, no safe zones. Nests attack together and stalkers hunt you. Kills fill your expedition loot: leave through a gate to bank it, or lose it if you're destroyed. Squads earn more."
+  "abyssRulesText": "No safe zones here, and the aliens are tougher and pay better. Nests attack as one and stalkers hunt you. Every kill fills your expedition loot: leave by a gate to bank it, or lose it if you're destroyed. Squads earn more.",
+  "enemiesInSector": "{count} enemy pilots in this sector"
 }

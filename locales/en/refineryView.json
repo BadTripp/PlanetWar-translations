@@ -30,7 +30,7 @@
   "max": "Max · {fmt}",
   "youHaveNoOre": "You have no {ore}.",
   "ingredient": "{icon}<b>{have}/{need}</b>",
-  "emptyHold": "Your hold is empty. Collect ore in space, refine it here, then boost your systems.",
+  "emptyHold": "Nothing in your hold. Collect ore in space, refine it here and then boost your systems.",
   "unitRate": "1 unit = {per} {unit}",
   "maxShort": "Max",
   "applyQty": "Apply ×{q}",
@@ -47,8 +47,8 @@
   "autoTag": "AUTO",
   "autoOn": "Auto-refine is on",
   "autoOnText": "New cargo is refined into {ore} as soon as it lands in your hold.",
-  "autoOffText": "Refine this ore automatically whenever your hold has the ingredients.",
-  "autoLocked": "Colonel supporter perk: refine automatically while you fly.",
+  "autoOffText": "Refines this ore by itself whenever your hold has the ingredients.",
+  "autoLocked": "Auto-refine while you fly is a Colonel supporter perk.",
   "autoUnlock": "See perks",
   "overloaded": "Hold overloaded by {over}. Your ore is safe, but you cannot collect or mine more: refine, apply or dump ore, or fly a ship with a larger hold."
 }

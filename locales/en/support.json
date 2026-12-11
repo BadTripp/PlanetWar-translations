@@ -6,7 +6,7 @@
   "pledgePower": "✓ Same power for everyone",
   "passKicker": "SUPPORTER PASS",
   "passTitle": "Keep the stars burning",
-  "passText": "Back the project: your subscription keeps development active and pays for the servers. In return, a few cosmetic and quality-of-life extras.",
+  "passText": "Want to help? A subscription pays for the servers and keeps development going. In return you get a few cosmetic and comfort extras.",
   "perMonth": "/ month",
   "whereTitle": "Where your support goes",
   "whereList": "Game servers · Development · New content",
@@ -55,7 +55,7 @@
   "avatarStep1": "Upload your picture to an image host (for example Imgur or Discord).",
   "avatarStep2": "Open the image on its own and copy its address (right click > Copy image address).",
   "avatarStep3": "The link must start with https:// and end with a PNG, JPG or WebP file (GIF needs Colonel).",
-  "avatarStep4": "Paste it above and press Save. The game fetches the image itself, so nobody sees your viewers' addresses.",
+  "avatarStep4": "Paste it above and press Save. The game fetches the image itself, so your viewers' addresses are never exposed.",
   "avatarLimits": "Up to 2 MB (4 MB for GIF). Pages that are not a direct image will not work.",
   "lasersTitle": "Laser shapes",
   "lasersHint": "One shape for each laser slot, in the order your lasers sit on the ship. Beam colours are not affected.",
@@ -133,7 +133,7 @@
   "upTitle": "Become a Colonel",
   "upText": "Auto-refine your ore, colour and animate your name, add a motto and GIF picture, see live farm stats and tint the HUD.",
   "codeTitle": "Redeem a code",
-  "codeText": "Got a code from an event or the community? Enter it here to claim its rewards. Each code works once per account.",
+  "codeText": "Got an event or community code? Redeem it here. One use per account.",
   "codePlaceholder": "Enter code",
   "codeRedeem": "Redeem",
   "styleSub": "Preview updates live. Save to show it to everyone.",
@@ -172,5 +172,8 @@
   "perk.avatar.d": "From any image link",
   "perk.report": "Weekly report",
   "perk.report.d": "Your farm over 7 days, in charts",
-  "unlocked": "Unlocked"
+  "unlocked": "Unlocked",
+  "roadmapTitle": "See what your support builds",
+  "roadmapText": "Follow the public roadmap: what is live, what we are working on and what comes next.",
+  "roadmapOpen": "Open the roadmap"
 }

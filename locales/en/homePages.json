@@ -9,13 +9,10 @@
   "neutralCrossroads": "Neutral crossroads",
   "abyss": "Abyss",
   "highRiskEndgame": "High-risk endgame",
-  "n01Atlas": "01 · Atlas",
   "exploreTheGalaxy": "Explore the galaxy",
   "selectASectorTo": "Select a sector to inspect its gates, stations and hostiles.",
-  "n02Hangar": "02 · Hangar",
   "theFleet": "The fleet",
-  "everyHullInThe": "Every hull in the game, with its slots and special ability.",
-  "n03Factions": "03 · Factions",
+  "everyHullInThe": "All hulls, their slots and their special abilities.",
   "chooseYourCompany": "Choose your company",
   "threeCompaniesThreeHome": "Three companies. Three home sectors. One galaxy.",
   "pilotWiki": "Pilot wiki",
@@ -54,8 +51,5 @@
   "flyFor": "Fly for {name} {ICON_ARROW}",
   "boss": "Boss",
   "galaxyMapOfSectors": "Galaxy map of {n, plural, one {# sector} other {# sectors}}",
-  "theRoadAhead": "The road ahead",
-  "whatYouCanPlay": "What you can play today, what we are building and what comes next.",
-  "n04Archive": "04 · Archive",
-  "n05Roadmap": "05 · Roadmap"
+  "theRoadAhead": "The road ahead"
 }

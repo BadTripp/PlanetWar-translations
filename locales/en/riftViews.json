@@ -51,7 +51,7 @@
   "payoutSlices": "Paid in parts: {a}% at wave {w1}, {b}% at wave {w2}, {c}% at wave {w3} (checkpoints, kept if you leave), and the rest at the end. Data cores and rift keys come only at the end.",
   "aeRemaining": "{left} AE left of {total}. You already took part of it at a checkpoint.",
   "fixedPayoutSlices": "Credits and XP pay out at these checkpoints. Aether, laser cells and data cores pay out at the final wave.",
-  "fixedGuestReward": "The pilot who opens the rift gets the Aether and the full laser cell reward. Each squad guest gets {pct}% of the laser cells.",
+  "fixedGuestReward": "Whoever opens the rift gets the Aether and the full laser cell reward. Squad guests each get {pct}% of the laser cells.",
   "personalRifts": "PERSONAL RIFTS",
   "intro": "Collect every fragment to open a portal. Probes can also uncover fragments for the other rifts.",
   "chooseRift": "Choose a rift",

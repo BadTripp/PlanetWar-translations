@@ -7,7 +7,7 @@
   "useMenu": "Use menu",
   "hotbarSlot": "Hotbar slot {i}",
   "customizeTouchButtons": "Customize touch buttons",
-  "dragTheButtonsWhere": "Drag the buttons where you like them. With a keyboard, focus a button and use the arrow keys.",
+  "dragTheButtonsWhere": "Drag the buttons where you want. Tap one to change its size. With a keyboard, select a button and use the arrows.",
   "reset": "Reset",
   "done": "Done",
   "buttonsBackInTheir": "Buttons back in their default places.",
@@ -17,5 +17,7 @@
   "removeButton": "Remove",
   "pickItem": "Choose the item for the new button.",
   "buttonAdded": "{name} button added. Drag it where you like.",
-  "buttonRemoved": "Button removed."
+  "buttonRemoved": "Button removed.",
+  "size": "Size",
+  "pickSize": "{name}: choose a size"
 }

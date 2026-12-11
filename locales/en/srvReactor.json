@@ -18,7 +18,7 @@
   "courierSheltered": "The courier is inside a safe zone.",
   "courierUnderAttack": "Your company's courier is under attack in {sector}!",
   "courierDestroyed": "Your company's courier was destroyed in {sector}.",
-  "yourShipmentLost": "Your shipment was lost: {returned} units wait for you at the base reactor.",
+  "yourShipmentLost": "Your shipment was lost. {returned} units are waiting for you at the base reactor.",
   "courierPlundered": "Courier destroyed: {units} units of loot dropped for you.",
   "courierEmpty": "Courier destroyed. It carried nothing.",
   "lootLimitReached": "Courier destroyed. Your daily loot limit is reached.",

@@ -3,7 +3,7 @@
   "empShockwaveNoHostile": "EMP Shockwave: no hostile targets within range.",
   "thatTargetCannotBe": "That target cannot be hooked again yet.",
   "thatTargetIsAlready": "That target is already marked.",
-  "targetingJammedWaitFor": "Targeting jammed: wait for the EMP to clear.",
+  "targetingJammedWaitFor": "Your targeting is jammed by an EMP. Wait for it to clear.",
   "selectAnEnemyTarget": "Select an enemy target first.",
   "targetOutOfRange": "Target out of range ({range})."
 }

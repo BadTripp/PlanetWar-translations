@@ -62,5 +62,5 @@
   "spendDataCoresOn2": "Spend data cores on skills. Unlocks at level {sheet}.",
   "reportBugFeedback": "Report bug / feedback",
   "tellUsWhatBroke": "Tell us what broke or what you would change.",
-  "expeditionLoot": "Expedition loot: leave the Abyss through a gate to bank it, or lose it if your ship is destroyed"
+  "expeditionLoot": "Expedition loot is banked when you leave the Abyss through a gate, and lost if your ship is destroyed"
 }

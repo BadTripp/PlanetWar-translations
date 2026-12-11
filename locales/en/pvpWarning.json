@@ -1,0 +1,15 @@
+{
+  "kicker": "WARNING",
+  "title": "You can now be attacked",
+  "lead": "From level {level}, other pilots can shoot you down outside the safe zones of your company.",
+  "loseHead": "If a pilot destroys you",
+  "loseCargo": "You drop all the cargo you carry",
+  "loseWear": "Your equipment takes damage and needs repairs",
+  "loseHonor": "You lose some Honor",
+  "safeHead": "How to stay safe",
+  "safePortals": "Your base and the safe portals of your company's sectors protect you: flee there when chased",
+  "safeMap": "In your company's sectors the minimap and the galaxy map show how many enemy pilots are there right now: check them before you fly",
+  "safeEscape": "Keep an escape route in mind and don't fly with a full hold far from home",
+  "protected": "Destroyed by a much stronger pilot? You are protected: your repairs cost less, or nothing at all.",
+  "goodLuck": "Good luck, pilot!"
+}
