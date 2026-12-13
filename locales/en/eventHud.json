@@ -21,8 +21,7 @@
   "bossHp": "Boss {hp}%",
   "bossWaiting": "Boss arriving",
   "bonusAuto": "Catch-up bonus",
-  "bonusClose": "Shrink buffs (they open again when a new one starts)",
+  "bonusClose": "Close (turn it back on in Settings)",
   "bonusMove": "Drag to move · double-click to reset",
-  "bonusTotal": "Total bonus",
-  "bonusOpen": "Show buffs"
+  "bonusTotal": "Total bonus"
 }

@@ -182,5 +182,7 @@
   "rolePilots": "Pilots",
   "roleDealsTakes": "deals {dealt} · takes {taken}",
   "cargoHold": "Cargo hold",
-  "cargoOverBy": "your ore is {over} over"
+  "cargoOverBy": "your ore is {over} over",
+  "roleBosses": "Group bosses",
+  "roleDeals": "deals {dealt}"
 }

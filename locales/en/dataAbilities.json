@@ -27,6 +27,7 @@
   "nanoRestoration.details.0": "Restores 35% hull and 30% shield over 6 s",
   "nanoRestoration.details.1": "30% strength on your own ship",
   "nanoRestoration.details.2": "Squad mates within 900",
+  "nanoRestoration.details.3": "Passive: repairs squad mates under alien fire nearby",
   "shieldBreaker.name": "Shield Breaker",
   "shieldBreaker.short": "BREAK",
   "shieldBreaker.summary": "Piercing volleys send more of your laser damage straight to the hull.",

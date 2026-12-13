@@ -428,6 +428,7 @@
   "alienStatsH": "Combat and rewards",
   "alienStatsP": "{name} has {hull} hull and {shield} shield. Each hit deals around {damage} damage. Destroying it pays {xp} XP and {credits} credits, before bonuses and sharing.",
   "alienRegen": "It heals quickly while it fights, so bring enough damage to finish it in one go.",
+  "alienGroupBoss": "Group boss. It crushes any ship but a tank, and the tank it holds needs a Warden to repair it: bring a Colossus or Bulwark, a Warden and damage dealers.",
   "alienWhereH": "Where to find it",
   "alienWhereP": "{name} is found in: {list}.",
   "alienWhereNone": "{name} has no regular sector spawns.",

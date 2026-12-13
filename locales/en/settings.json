@@ -138,6 +138,8 @@
   "keysHint": "Open a slot's arrow and press Key to change it.",
   "resetKeys": "Reset keys",
   "pressAKey": "Press a key…",
+  "bonusBox": "Bonus box",
+  "bonusBoxHint": "Shows your company's reward bonuses on screen.",
   "hullAlert": "Low hull warning",
   "hullAlertHint": "The screen edge turns red when the hull drops below this level."
 }

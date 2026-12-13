@@ -22,5 +22,6 @@
   "dailyAnySector": "Daily · any sector",
   "weeklyLevel": "Weekly · level {level} · any sector",
   "raidMoreCouriers": "Destroy {left} more loaded enemy couriers",
-  "deliverMoreByCourier": "Have {left} more ore delivered by courier"
+  "deliverMoreByCourier": "Have {left} more ore delivered by courier",
+  "soloRoute": "Solo: {name} {n}/{per} to the next boss"
 }

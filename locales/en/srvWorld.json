@@ -26,6 +26,7 @@
   "noMilestoneRewardsReady": "No milestone rewards ready.",
   "attackingAnAllyCosts": "Attack an ally and you lose honor and rank points.",
   "raidTargetRegeneratesHull": "{name} regenerates hull and shields. Keep damage up as a squad.",
+  "raidNeedsTank": "{name} crushes any ship but a tank. Bring a Colossus or a Bulwark, and a Warden to repair it.",
   "youLeftTheSector": "You left the sector and the void is damaging your ship. Go back now!",
   "shipDestroyedCargoDropped": "Ship destroyed: {lost} cargo dropped ({fraction}%).",
   "jumpCancelledYouMoved": "Jump cancelled: you moved away from the gate.",

@@ -14,6 +14,7 @@
   "supplyCache": "SUPPLY CACHE",
   "santaGift": "SANTA HAT GIFT",
   "boss": "BOSS · ",
+  "groupBoss": "[Group] ",
   "gateCharging": "GATE CHARGING · {name}",
   "tapToJumpTo": "TAP TO JUMP TO {name}",
   "clickOrPressJ": "CLICK OR PRESS J · JUMP TO {name}",
