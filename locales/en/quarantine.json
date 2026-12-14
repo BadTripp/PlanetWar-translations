@@ -1,0 +1,8 @@
+{
+  "title": "Your account is in quarantine",
+  "body": "Automation or cheating was detected on this account. You can keep playing in a separate world, only with other accounts in quarantine. You can still use the game chat, where your name is marked. Rankings, clans, trading, events and rifts are closed. What you earn in quarantine is not added to your account.",
+  "until": "The quarantine ends on {date}.",
+  "ok": "I understand",
+  "badge": "QUARANTINE",
+  "mark": "In quarantine"
+}

@@ -428,7 +428,7 @@
   "alienStatsH": "Combat and rewards",
   "alienStatsP": "{name} has {hull} hull and {shield} shield. Each hit deals around {damage} damage. Destroying it pays {xp} XP and {credits} credits, before bonuses and sharing.",
   "alienRegen": "It heals quickly while it fights, so bring enough damage to finish it in one go.",
-  "alienGroupBoss": "Group boss. It crushes any ship but a tank, and the tank it holds needs a Warden to repair it: bring a Colossus or Bulwark, a Warden and damage dealers.",
+  "alienGroupBoss": "Group boss. It grows furious against any ship but a tank, and the tank it holds needs a Warden to repair it: bring a Colossus or Bulwark, a Warden and damage dealers.",
   "alienWhereH": "Where to find it",
   "alienWhereP": "{name} is found in: {list}.",
   "alienWhereNone": "{name} has no regular sector spawns.",
@@ -802,5 +802,7 @@
   "shipBlurbHauler": "The industrial workhorse. It has the biggest cargo hold and the most extra slots, mines faster with its ability and loads company couriers for free. It is slow and weak in a fight, so pick your battles.",
   "shipBlurbColossus": "A heavy tank bought with Aether. Bastion Mode makes you nearly untouchable for a few seconds and pulls aliens away from your squad.",
   "shipBlurbStiletto": "A fast assassin bought with Aether. It has the most laser slots of any quick ship and Death Mark to focus a single target down. It is fragile once it is caught.",
-  "shipBlurbSovereign": "The artillery of the fleet, with more laser slots than any other hull. Imperial Supremacy trades speed for damage and reach, so you can hit from beyond your enemy's range. It is big and slow, so keep your distance."
+  "shipBlurbSovereign": "The artillery of the fleet, with more laser slots than any other hull. Imperial Supremacy trades speed for damage and reach, so you can hit from beyond your enemy's range. It is big and slow, so keep your distance.",
+  "mineralsPvp": "Some minerals boost weapons less against enemy pilots: {list}. Against aliens and bosses they always give the full bonus.",
+  "oreBoostPvp": "Against enemy pilots its weapon bonus is weaker. Against aliens and bosses it gives the full bonus."
 }

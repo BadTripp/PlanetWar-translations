@@ -1,4 +1,6 @@
 {
+  "flightBlocked": "Formation flight requires a free ship outside rifts and 10 seconds out of combat.",
+  "flightDistance": "Move within {distance} units of your squad leader in the same sector.",
   "nameMissingOrAmbiguous": "Couldn't tell who you mean. Select the player on the map.",
   "thatPlayerIsAlready": "That player is already in a group.",
   "onlyTheGroupLeader": "Only the group leader can invite.",

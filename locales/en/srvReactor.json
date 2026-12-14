@@ -19,6 +19,8 @@
   "courierUnderAttack": "Your company's courier is under attack in {sector}!",
   "courierDestroyed": "Your company's courier was destroyed in {sector}.",
   "yourShipmentLost": "Your shipment was lost. {returned} units are waiting for you at the base reactor.",
+  "raidLoadTooSmall": "Courier not counted for your contract: it carried less than {min} ore.",
+  "raidDamageTooLow": "Courier not counted for your contract: you dealt less than {min}% of the damage.",
   "courierPlundered": "Courier destroyed: {units} units of loot dropped for you.",
   "courierEmpty": "Courier destroyed. It carried nothing.",
   "lootLimitReached": "Courier destroyed. Your daily loot limit is reached.",

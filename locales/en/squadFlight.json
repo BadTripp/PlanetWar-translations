@@ -1,0 +1,18 @@
+{
+  "title": "Formation flight",
+  "wedge": "V",
+  "column": "Column",
+  "line": "Line abreast",
+  "stop": "End",
+  "join": "Follow leader",
+  "detach": "Break away",
+  "following": "In formation",
+  "leadHint": "Choose a formation and steer as usual. Nearby pilots can join.",
+  "wait": "The leader can choose a flight formation.",
+  "ready": "Join the {shape} formation near your leader.",
+  "active": "Flying in {shape} formation. Steer manually to break away.",
+  "leading": "{n, plural, one {# pilot following} other {# pilots following}}",
+  "available": "Formation ready. Open Squad to follow your leader.",
+  "ended": "Formation flight ended. You have control.",
+  "manual": "Jumps are manual. Combat breaks formation."
+}

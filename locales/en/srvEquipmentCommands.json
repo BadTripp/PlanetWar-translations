@@ -12,6 +12,7 @@
   "configurationActive": "Configuration {h} active",
   "noFreeDroneModule": "No free drone module slot ({length}/{h}).",
   "equipADroneFirst": "Equip a drone first. Drones provide the module slots.",
+  "enginesShipOnly": "Engines only fit the ship's generator slots, not UAVs.",
   "outfitSaved": "Build \"{name}\" saved.",
   "outfitDeleted": "Build deleted.",
   "outfitShipGone": "Build \"{name}\": that ship is no longer in your hangar.",
