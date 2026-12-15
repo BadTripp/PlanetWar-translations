@@ -53,5 +53,9 @@
   "profileUnavailable": "The profile is not available right now.",
   "clan": "Clan",
   "yourClan": "Your clan",
-  "newSupreme": "{name} is the new Supreme Commander of {company}"
+  "newSupreme": "{name} is the new Supreme Commander of {company}",
+  "clanMembers": "Members",
+  "clanXp": "Clan XP",
+  "clanKills": "PvP kills",
+  "backToProfile": "Back to profile"
 }

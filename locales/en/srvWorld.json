@@ -26,6 +26,8 @@
   "noMilestoneRewardsReady": "No milestone rewards ready.",
   "attackingAnAllyCosts": "Attack an ally and you lose honor and rank points.",
   "raidTargetRegeneratesHull": "{name} regenerates hull and shields. Keep damage up as a squad.",
+  "raidResetsWhenLeft": "{name} recovers fully if the squad stops attacking. Keep the pressure on.",
+  "soakRift": "{name} opens a rift: two ships must fly into the green circle and stay there.",
   "raidNeedsTank": "{name} grows furious against any ship but a tank. Bring a Colossus or a Bulwark, and a Warden to repair it.",
   "bossEnraged": "{name} is enraged: your ship will not last. Get away or let a tank take over.",
   "youLeftTheSector": "You left the sector and the void is damaging your ship. Go back now!",

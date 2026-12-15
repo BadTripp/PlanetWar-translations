@@ -1,3 +1,4 @@
 {
-  "boss": "BOSS"
+  "boss": "BOSS",
+  "hardened": "Hardened {n}"
 }

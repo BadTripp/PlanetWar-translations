@@ -129,5 +129,7 @@
   "descriptionHint": "Tell pilots what your clan is about",
   "pictureLink": "PICTURE LINK",
   "saveProfile": "Save profile",
-  "pictureExplain": "Use a direct https link to a PNG, JPG or WEBP image up to 2 MB. Leave it empty to show the tag. Your clan members and pilots of your company can see the picture and description."
+  "pictureExplain": "Use a direct https link to a PNG, JPG or WEBP image up to 2 MB. Leave it empty to show the tag. Your clan members and pilots of your company can see the picture and description.",
+  "discordInvite": "DISCORD INVITE",
+  "joinDiscord": "Clan Discord"
 }

@@ -1,5 +1,6 @@
 {
   "expeditionLost": "Your ship was destroyed: expedition loot lost ({xp, number} XP · {credits, number} CR · {aether, number} Aether).",
+  "hardened": "This nest has hardened (level {n}): it is tougher and hits harder, for the same rewards.",
   "squadBonus": "Abyss squad: {n} pilots fighting together, +{pct}% rewards for each of you.",
-  "pack": "Abyss pack ×{n}: {n} pilots on this alien, it has +{hp}% health and deals +{dmg}% damage."
+  "packRule": "Abyss squad: heavy aliens gain +{hp}% health and +{dmg}% damage for each extra pilot attacking them."
 }
