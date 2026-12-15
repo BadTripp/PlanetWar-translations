@@ -6,7 +6,7 @@
   "n3JumpClickFly": "<i class=\"rc-step\">3</i><span><b>Jump</b>Click <em>Fly to gate</em> below the minimap (or fly there yourself) and press <kbd>J</kbd>. The route updates after every jump.</span>",
   "gotIt": "Got it",
   "route": "ROUTE",
-  "jump": "{jumps} jump",
+  "jump": "{jumps, plural, one {# jump} other {# jumps}}",
   "nextGate": "Next gate",
   "hereJ": "HERE · J",
   "flyToGate": "Fly to gate"

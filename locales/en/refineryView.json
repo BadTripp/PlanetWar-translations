@@ -51,6 +51,16 @@
   "autoLocked": "Auto-refine while you fly is a Colonel supporter perk.",
   "autoUnlock": "See perks",
   "overloaded": "Hold overloaded by {over}. Your ore is safe, but you cannot collect or mine more: refine, apply or dump ore, or fly a ship with a larger hold.",
-  "pvpTag": "vs pilots +{pct}%",
-  "pvpHint": "Against enemy pilots this mineral boosts your weapons less. Against aliens and bosses it gives the full bonus."
+  "pvpHint": "Against enemy pilots this ore boosts your weapons less. Against aliens and bosses it gives the full bonus.",
+  "everyTarget": "All targets",
+  "vsAliens": "Aliens & bosses",
+  "vsPilots": "Pilots",
+  "perUnit": "Per unit",
+  "boostIdleHint": "Apply ore to power it up",
+  "replaceQty": "Replace ×{q}",
+  "bestAliens": "Best vs aliens",
+  "bestPilots": "Best vs pilots",
+  "lastsLongest": "Lasts longest",
+  "bonus": "Bonus",
+  "swapLoss": "Replaces {ore}: {remaining} lost"
 }

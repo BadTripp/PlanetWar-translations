@@ -1,5 +1,5 @@
 {
   "cargoReservedForThe": "Cargo reserved for the group that defeated the alien.",
   "cargoHoldFullRefine": "Cargo hold full: refine or apply your ore.",
-  "boxLimit": "Daily bonus box prizes used up. More tomorrow."
+  "boxLimit": "Bonus box prizes used up for this hour. They pay again at the next hour."
 }

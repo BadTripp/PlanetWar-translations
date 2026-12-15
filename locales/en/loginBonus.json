@@ -12,7 +12,7 @@
   "claimEveryDayTo": "Claim every day to keep the path alive. Skip a day and it restarts from day 1.",
   "youSkippedDaysToo": "You skipped {missed} days: too many to restore (max {LOGIN_RESTORE_MAX}). The path restarts from day 1.",
   "thePathRestartsFrom": "The path restarts from day 1.",
-  "restoreDay": "Restore {missed} day",
+  "restoreDay": "Restore {missed, plural, one {# day} other {# days}}",
   "loginBonus2": "/// LOGIN BONUS · RESETS IN <b class=\"lb-timer\">{now}</b>",
   "claimedToGo": "<span class=\"lb-n\">{run}</span> claimed · <span class=\"lb-left\">{togo}</span> to go",
   "close": "Close",

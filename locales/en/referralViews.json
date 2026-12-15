@@ -3,7 +3,7 @@
   "cr": "{credits} CR",
   "xp": "{xp} XP",
   "cores": "{disks} cores",
-  "key": "{keys} key",
+  "key": "{keys, plural, one {# key} other {# keys}}",
   "recruitPilots": "RECRUIT PILOTS",
   "inviteFriendsEarnTogether": "Invite friends, <em>earn together</em>",
   "yourRecruitsGetA": "Your recruits get a welcome pack that skips the slow start. You are paid as they play: at each level they reach, and again at every rank of the recruiter ladder.",
