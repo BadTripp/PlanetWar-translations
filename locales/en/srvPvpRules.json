@@ -10,5 +10,6 @@
   "pilotsAboveLevelAre": "Pilots above level {max} cannot be attacked here.",
   "creatorPilotsAreApart": "Creator recording pilots cannot fight regular pilots.",
   "noBracket": "Your level has no PvP bracket in this event.",
-  "otherBracket": "Here you can only fight pilots of level {from}-{to}."
+  "otherBracket": "Here you can only fight pilots of level {from}-{to}.",
+  "noBorder": "There is no PvP in the Space Border."
 }

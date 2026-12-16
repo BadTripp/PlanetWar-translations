@@ -1,0 +1,9 @@
+{
+  "flyTo": "Fly to {station} · {km} km",
+  "km": "{km} km",
+  "build": "Your Bits",
+  "open": "Open",
+  "close": "Close",
+  "touch.installText": "Fly to the Forge, tap it and put the Bit in its bay.",
+  "touch.stationsLead": "Every map has five stations. Fly inside the ring and tap the station button. They show on the minimap."
+}

@@ -1,5 +1,6 @@
 {
   "pilot": "PILOT",
   "ship": "SHIP",
-  "missions": "MISSIONS"
+  "missions": "MISSIONS",
+  "border": "BORDER"
 }

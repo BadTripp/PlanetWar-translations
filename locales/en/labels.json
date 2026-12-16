@@ -1,4 +1,7 @@
 {
   "boss": "BOSS",
-  "hardened": "Hardened {n}"
+  "eliteRare": "RARE",
+  "guardian": "GUARDIAN",
+  "hardened": "Hardened {n}",
+  "lord": "LORD"
 }

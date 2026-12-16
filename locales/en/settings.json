@@ -141,5 +141,7 @@
   "bonusBox": "Bonus box",
   "bonusBoxHint": "Shows your company's reward bonuses on screen.",
   "hullAlert": "Low hull warning",
-  "hullAlertHint": "The screen edge turns red when the hull drops below this level."
+  "hullAlertHint": "The screen edge turns red when the hull drops below this level.",
+  "codexRow": "Space Border codex<small>Reread how the Border works.</small>",
+  "codexReread": "Read again"
 }

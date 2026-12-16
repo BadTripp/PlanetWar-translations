@@ -24,6 +24,8 @@
   "firesXDamageLaserCost": "Fires x{mult} damage laser cells. Uses {cost} cells per laser on every shot.",
   "standardLaserCellsUnlimited": "Standard laser cells. Unlimited supply.",
   "damage": "DAMAGE ×{mult}",
+  "borderLocked": "SPACE BORDER: ONLY x1 AND x2 CELLS",
+  "borderLockedShort": "LOCKED",
   "shieldOnlyDrains": "SHIELD ONLY · DRAINS INTO YOURS",
   "guidedRocketFiredAt": "Guided rocket fired at your target. Shares one cooldown with every rocket type.",
   "damage2": "DAMAGE {damage}",

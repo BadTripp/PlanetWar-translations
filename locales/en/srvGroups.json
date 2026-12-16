@@ -8,5 +8,7 @@
   "inviteSentTo": "Invite sent to {name}.",
   "inviteExpired": "Invite expired.",
   "theGroupIsNo": "The group is no longer available.",
-  "creatorsGroupApart": "Creator recording pilots can group only with other creator pilots."
+  "creatorsGroupApart": "Creator recording pilots can group only with other creator pilots.",
+  "borderDisbanded": "Group disbanded: the Space Border allows at most {max} pilots in a group.",
+  "borderGroupFull": "A group with a pilot in the Space Border holds at most {max} pilots."
 }

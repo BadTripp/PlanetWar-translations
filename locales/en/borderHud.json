@@ -1,0 +1,21 @@
+{
+  "instabilities": "Instabilities",
+  "next": "Next: {list}",
+  "breach": "Breach",
+  "breachRest": "Breach resting",
+  "breachReady": "Breach · {waves} waves",
+  "breachHint": "Fly into the ring to start it.",
+  "wave": "Wave {wave}/{waves} · {alive} left",
+  "party": "{n, plural, one {alone} other {party of #}}",
+  "gatekeeper": "Gatekeeper {k}/{of}",
+  "hunt": "Apex hunt {k}/{of}",
+  "enraged": "Enraged: it hits much harder",
+  "enrageIn": "Enrage in",
+  "bossOnYou": "The boss targets you",
+  "targeted": "{n, plural, one {1 alien on you} other {# aliens on you}}",
+  "slowed": "Slowed {s} s",
+  "jammed": "Jammed {s} s",
+  "target": "Target",
+  "counter": "Counter: {affix}",
+  "moreBits": "+{p}% Bit drop"
+}
