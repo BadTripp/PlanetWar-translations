@@ -13,7 +13,7 @@
   "cooldown": "Ability recharge",
   "needNext": "Space Border {n} needs {need}",
   "empty": "Empty",
-  "outside": "Bits work only inside the Space Border. Its gate is in Frontier IV: a pass costs {ae, number} Aether.",
+  "outside": "Inside the Space Border Bits work in full. Outside it only damage and protection against aliens count, with a lower limit, and the Bits wear out faster. Change your Bits at your company base with D, or at the Forge. The Space Border gate is in Frontier IV: a pass costs {ae, number} Aether.",
   "unlocked": "Open up to {n}",
   "lost": "{n, plural, one {# worn out} other {# worn out}}",
   "power": "Power in the Border",
@@ -34,6 +34,7 @@
   "fractured": "fractured",
   "activeHint": "Active about {u}% of a fight: the value counts on average.",
   "whenActive": "{v} when active",
+  "offOutside": "This affix is disabled outside Space Border.",
   "price": "Price: {price}",
   "durability": "Durability",
   "potential": "Potential",
@@ -86,7 +87,7 @@
   "vLock": "Locked",
   "vFuse": "Fused · {rarity}",
   "vEquip": "Installed",
-  "cx.pve.where": "Against aliens, only inside the Space Border",
+  "cx.pve.where": "Against aliens. Outside the Space Border only damage and protection count",
   "cx.pve.cap": "Up to +60% attack and +60% defense",
   "cx.pve.drop": "Dropped by Space Border aliens, elites and guardians",
   "cx.pve.wear": "Wears while you fight aliens in the Space Border",
@@ -223,5 +224,6 @@
   "fz.recipes": "Your recipes",
   "fz.warn": "The 3 Bits are consumed. The new one rolls fresh modifieres.",
   "sh.breakTitle": "Break a spare Bit",
-  "sh.noSpare": "No spare Bits to break."
+  "sh.noSpare": "No spare Bits to break.",
+  "renew": "Renew +{minutes} min · {ae, number} AE"
 }

@@ -48,6 +48,7 @@
   "motto": "Motto",
   "mottoHint": "Up to 40 characters, shown on your profile.",
   "hudColor": "HUD colour",
+  "dmgColor": "Damage numbers colour",
   "hudReset": "Default",
   "avatarTitle": "Profile picture",
   "avatarUrl": "Image link",

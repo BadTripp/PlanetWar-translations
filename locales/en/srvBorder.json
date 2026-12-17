@@ -33,10 +33,15 @@
   "lordNoBit": "Lord destroyed. No Bit this time: within {n} more kills one is certain.",
   "raidBoss": "Group boss: a tank must hold it and a healer must keep the group up.",
   "need.forge": "Do this at the Forge, by the entry.",
+  "needBase": "Change Bits at the Forge, or at your company base.",
   "need.anvil": "Refine at the Anvil.",
   "need.polisher": "Polish at the Polisher.",
   "need.engraver": "Graft, extract and lock at the Engraver.",
   "need.crucible": "Fuse at the Crucible.",
   "lowShare": "No Bit roll: you did too little of the damage.",
-  "gateNoCredit": "No unlock progress: a pilot behind you nearby made this guardian weaker."
+  "gateNoCredit": "No unlock progress: a pilot behind you nearby made this guardian weaker.",
+  "passRenewed": "Space Border pass renewed: {ae, number} Aether for {minutes} more minutes.",
+  "passFull": "Your pass already covers more than {minutes} minutes: renew later.",
+  "passLow": "Your Space Border pass ends in {minutes, plural, one {# minute} other {# minutes}}: renew it to stay.",
+  "gateMismatch": "This guardian was pulled at a different strength than your next step: a kill here gives you no unlock progress. Step back and let it reset."
 }

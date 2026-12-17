@@ -5,5 +5,16 @@
   "open": "Open",
   "close": "Close",
   "touch.installText": "Fly to the Forge, tap it and put the Bit in its bay.",
-  "touch.stationsLead": "Every map has five stations. Fly inside the ring and tap the station button. They show on the minimap."
+  "touch.stationsLead": "Every map has five stations. Fly inside the ring and tap the station button. They show on the minimap.",
+  "bm.ship": "Ship",
+  "bm.stash": "Stash",
+  "bm.detail": "Details",
+  "bm.forge": "Forge",
+  "bm.legend.eq": "On ship",
+  "bm.legend.up": "Better",
+  "bm.legend.new": "New",
+  "bm.pickFor": "Choose a Bit for the {bay} bay",
+  "bm.tapBay": "Tap a bay to see or change its Bit",
+  "bm.empty": "Empty bay",
+  "bm.codex": "Codex"
 }
