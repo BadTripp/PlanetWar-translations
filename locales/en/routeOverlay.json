@@ -6,7 +6,10 @@
   "riftFull": "{name} · {host}'s run · Full {pilots}/{cap}",
   "riftWait": "{name} · Paused · Wait for {host}",
   "riftLocked": "{name} · Squad uses the leader's rift",
+  "riftSealed": "{name} · {host}'s run · Open your own {name} to join",
   "riftWaveMismatch": "{name} · {host}'s run at wave {wave} · Yours is at wave {mine}",
   "riftOpenOwn": "→ {name} · Start your run",
-  "riftFullReserved": "{name} · {host}'s run · Full: last place kept for {host}"
+  "riftFullReserved": "{name} · {host}'s run · Full: last place kept for {host}",
+  "riftJoinCost": "→ {name} · {host}'s run · Wave {wave} · {pilots}/{cap} · Costs your {name}",
+  "riftClosed": "{name} · Closed · Nobody in the squad has it open"
 }

@@ -14,5 +14,6 @@
   "leftSquadLeaveAfterWave": "You left the squad: you will leave this rift before the next wave starts.",
   "sentHomeLeftSquad": "You left the squad, so you left the rift.",
   "hostLeftSquadLeaveAfterWave": "{name} left the squad and this is their rift: you will leave it before the next wave starts.",
-  "guestNoShare": "No reward this time: deal a fair share of the damage to be paid in a squad rift."
+  "guestNoShare": "No reward this time: deal a fair share of the damage to be paid in a squad rift.",
+  "guestsRefunded": "{count} pilot(s) who had not cleared a wave got their rift back."
 }

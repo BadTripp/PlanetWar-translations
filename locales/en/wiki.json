@@ -492,7 +492,7 @@
   "riftsGuideH4": "The rifts",
   "riftsGuideP4": "Four rifts exist, each harder than the last. Every one lists its waves, so you can plan your build for each one.",
   "riftsGuideTipTitle": "Squads",
-  "riftsGuideTipText": "Most rifts are solo. The Abyssal Crown can be joined by your squad. The Dread Nexus is for whole clans.",
+  "riftsGuideTipText": "Most rifts are solo. Your squad can join the Abyssal Crown: every pilot who joins a run they did not start spends their own open Crown, and gets it back if the host leaves the squad before they clear a wave. The Dread Nexus is for whole clans.",
   "riftLead": "{desc} It needs level {level}.",
   "riftH1": "Opening it",
   "riftP1": "It takes {parts} fragments to open. Each probe has a chance to yield one. You can clear this rift up to {cap} times a day.",
@@ -567,6 +567,7 @@
   "cargoP1": "Ore goes into your cargo hold. Capacity is limited by your ship and a full hold stops you picking up more: refine it, apply it to your gear, deliver it to the reactor or dump some. Cargo is lost when you are destroyed.",
   "cargoH2": "Wrecks and boxes",
   "cargoP2": "Destroyed aliens leave wrecks with ore. Click minerals or cargo in space to fly over and collect them: collecting takes time and stops if you move. Some kills also drop bonus boxes, which can hold Aether, and now and then a very rich wreck.",
+  "cargoSalvageLevel": "Map alien wrecks give less common ore when the alien is far below the collecting pilot's level. Other ore, resource nodes and rift wrecks are unaffected.",
   "cargoH3": "Loot in groups",
   "cargoP3": "Loot dropped by your own kills belongs to you for a short time, so nobody can steal it from under you.",
   "refineryTitle": "The refinery",
@@ -804,5 +805,15 @@
   "shipBlurbStiletto": "A fast assassin bought with Aether. It has the most laser slots of any quick ship and Death Mark to focus a single target down. It is fragile once it is caught.",
   "shipBlurbSovereign": "The artillery of the fleet, with more laser slots than any other hull. Imperial Supremacy trades speed for damage and reach, so you can hit from beyond your enemy's range. It is big and slow, so keep your distance.",
   "mineralsPvp": "Some minerals boost weapons less against enemy pilots: {list}. Against aliens and bosses they always give the full bonus.",
-  "oreBoostPvp": "Against enemy pilots its weapon bonus is weaker. Against aliens and bosses it gives the full bonus."
+  "oreBoostPvp": "Against enemy pilots its weapon bonus is weaker. Against aliens and bosses it gives the full bonus.",
+  "bossGuideTitle": "Reading a boss fight",
+  "bossGuideLead": "One language for every boss.",
+  "bossGuideKeywords": "boss fight group boss fury aggro lock-on ring legend icons frame glyph recap notes",
+  "bossGuideH1": "The frame and the picture",
+  "bossGuideP1": "Every group boss speaks the same language. The frame around an icon tells you who is in danger; the picture inside tells you which danger it is. During a fight, open the Boss notes to find this legend again.",
+  "bossGuideH2": "The legend",
+  "bossGuideH3": "The lock-on ring",
+  "bossGuideP3": "Brackets close round the ship a boss is locked on. The gauge around it shows the fury building, with a notch where the damage starts to climb. If the ship is yours, the edge of the screen darkens and beats faster.",
+  "bossGuideH4": "When your ship falls",
+  "bossGuideP4": "The wreck report names what brought you down, in a line or two. It points at what happened and never at what to press. The same cause twice against the same boss earns a small hint."
 }

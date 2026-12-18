@@ -3,5 +3,6 @@
   "depleted": "{name}: depleted.",
   "selectATarget": "Select a target.",
   "rackStillLoadingRockets": "Rack still loading… rockets load one by one.",
-  "noSalvoRocketsIn": "No salvo rockets in stock: buy Salvo Rockets in Shop → Ammo, then pick the type in the hotbar."
+  "noSalvoRocketsIn": "No salvo rockets in stock: buy Salvo Rockets in Shop → Ammo, then pick the type in the hotbar.",
+  "borderCreditsOnly": "The Space Border only allows credit rockets and credit salvo rockets."
 }
