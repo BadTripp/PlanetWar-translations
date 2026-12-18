@@ -23,7 +23,7 @@
   "aTimelineOfWhat": "Everything that happened to your ship: rewards, purchases, repairs and refused actions.",
   "checkItWhenSomething": "Look here when something didn't go the way you expected.",
   "equipment": "Equipment",
-  "loadoutTheCentreShows": "Loadout: your slots are in the centre, your inventory on the right. Click an item to fit it, click a fitted one to take it off.",
+  "loadoutTheCentreShows": "Loadout: your slots are on top, what you own below. Click an item to fit it; click a slot to see only what fits it, compared with what is there.",
   "rightClickAnItemPress": "Right-click an item (press and hold on touch) to repair or sell it. You can only change equipment in a safe zone.",
   "dronesAddSlots": "Want more lasers and generators? Drones add the slots.",
   "refinery": "Refinery",

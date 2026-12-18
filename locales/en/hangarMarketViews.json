@@ -183,5 +183,17 @@
   "cargoHold": "Cargo hold",
   "cargoOverBy": "your ore is {over} over",
   "roleBosses": "Group bosses",
-  "roleDeals": "deals {dealt}"
+  "roleDeals": "deals {dealt}",
+  "slotPickTip": "Click to pick this slot · drag to remove",
+  "slotPickEmptyTip": "Click to see what fits here, or drag an item in.",
+  "noGain": "No gain",
+  "slotsFull": "Slots full",
+  "replaces": "replaces {name}",
+  "best": "Best",
+  "slotReplacing": "Replacing · {group} {n}",
+  "slotFilling": "Fit into · {group} {n}",
+  "slotRemove": "Remove",
+  "slotDone": "Done",
+  "slotDoneAria": "Stop choosing for this slot",
+  "slotPickedHint": "Click an item to put it here · Esc or Done to go back"
 }
