@@ -1,5 +1,8 @@
 {
   "cargoReservedForThe": "Cargo reserved for the group that defeated the alien.",
   "cargoHoldFullRefine": "Cargo hold full: refine or apply your ore.",
-  "boxLimit": "Bonus box prizes used up for this hour. They pay again at the next hour."
+  "boxLimit": "Bonus box prizes used up for this hour. They pay again at the next hour.",
+  "holdFullBox": "Cargo hold full: the ore from this box was lost. Refine or apply your ore first next time.",
+  "supporterWon": "Prize: {days} days of supporter level {level}!",
+  "supporterHave": "You already have this supporter level: this box is for someone else."
 }

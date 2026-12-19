@@ -7,7 +7,7 @@
   "breachHint": "Fly into the ring to start it.",
   "wave": "Wave {wave}/{waves} · {alive} left",
   "party": "{n, plural, one {alone} other {party of #}}",
-  "gatekeeper": "Gatekeeper {k}/{of}",
+  "gatekeeper": "Counts as kill {k}/{of}",
   "hunt": "Apex hunt {k}/{of}",
   "enraged": "Enraged: it hits much harder",
   "enrageIn": "Enrage in",
@@ -17,5 +17,8 @@
   "jammed": "Jammed {s} s",
   "target": "Target",
   "counter": "Counter: {affix}",
-  "moreBits": "+{p}% Bit drop"
+  "moreBits": "+{p}% Bit drop",
+  "pulseIn": "Pulse in {s} s",
+  "pulseGrow": "Pulse x{x}, growing",
+  "answers": "What answers it"
 }

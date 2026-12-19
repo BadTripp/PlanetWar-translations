@@ -154,5 +154,8 @@
   "overRoom": "Room for {n, number} units only",
   "fxPoints": "+{n, number} reactor points",
   "fxLoad": "{n, number} ore loaded",
-  "feedByCourier": "You can't give ore to the base directly. Load it on your company's Courier in sectors 2 to 7 and the points arrive when it does."
+  "feedByCourier": "You can't give ore to the base directly. Load it on your company's Courier in sectors 2 to 7 and the points arrive when it does.",
+  "leagueCrate": "league prize",
+  "giftPackage": "Choose one package: Burst Cells or Barrage Cells. The amount is fixed, so it cannot be rolled.",
+  "giftPick": "Pick your package"
 }

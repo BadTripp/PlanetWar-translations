@@ -43,5 +43,6 @@
   "passRenewed": "Space Border pass renewed: {ae, number} Aether for {minutes} more minutes.",
   "passFull": "Your pass already covers more than {minutes} minutes: renew later.",
   "passLow": "Your Space Border pass ends in {minutes, plural, one {# minute} other {# minutes}}: renew it to stay.",
-  "gateMismatch": "This guardian was pulled at a different strength than your next step: a kill here gives you no unlock progress. Step back and let it reset."
+  "gateMismatch": "This guardian was pulled at a different strength than your next step: a kill here gives you no unlock progress. Step back and let it reset.",
+  "gateProgress": "Guardian down {k}/{of}. {left, plural, one {# more kill} other {# more kills}} to open Space Border {next}: it comes back stronger each time."
 }

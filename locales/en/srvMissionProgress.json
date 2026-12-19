@@ -1,6 +1,14 @@
 {
   "beaconReached": "Beacon {progress}/{count} reached · {name}",
+  "featFailedDeath": "Challenge failed · {name}: your ship was destroyed. The count is back to 0.",
+  "featFailedLogin": "Challenge reset · {name}: the timer does not survive a logout. The count is back to 0 and the clock has started again.",
+  "featFailedTime": "Challenge failed · {name}: time ran out. The count is back to 0 and the clock has restarted.",
+  "featSquadBroken": "{name}: a squad member left or the squad broke up. The shared count is back to 0.",
+  "featSquadDeath": "{name}: {who}'s ship was destroyed. The squad's count is back to 0.",
+  "featSquadShare": "{name}: you did not do a tenth of the shared count, so you are not paid. Your count is back to 0.",
+  "featSquadSize": "{name}: you need at least {need} squad members in this sector with the feat accepted ({have} now). Nothing counts until then.",
   "missionComplete": "Mission complete",
   "missionCompleteHonorLog": "Mission complete: {name} · +{credits} CR · +{xp} XP · +{uridium} AE · +{honor} honor",
-  "missionCompleteLog": "Mission complete: {name} · +{credits} CR · +{xp} XP · +{uridium} AE"
+  "missionCompleteLog": "Mission complete: {name} · +{credits} CR · +{xp} XP · +{uridium} AE",
+  "oreReward": "Mission reward · {amount} {ore} added to your hold."
 }

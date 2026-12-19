@@ -61,5 +61,13 @@
   "recapHint_fury": "Ships built for it hold the boss well, and a squad can pull it off you.",
   "recapHint_crush": "A braced ship answers it.",
   "recapHint_plague": "Something in a squad can cure it.",
-  "recapHint_rend": "A squad mate's repairs can keep up with it."
+  "recapHint_rend": "A squad mate's repairs can keep up with it.",
+  "name_pulse": "Pulse",
+  "name_enrage": "Enrage",
+  "glyph_pulse": "The guardian sends out a pulse every few seconds that hurts everyone close to it.",
+  "glyph_enrage": "Past its timer the boss hits much harder.",
+  "recap_pulse": "Its pulse kept hitting you, and it swells the longer the fight lasts.",
+  "recap_enrage": "The fight ran past its timer and the boss hit much harder.",
+  "recapHint_pulse": "Defense Bits blunt it, and a faster kill ends it before it swells.",
+  "recapHint_enrage": "Watch the timer on the boss card: more damage, or a squad that focuses its fire, ends it in time."
 }

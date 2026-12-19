@@ -1,0 +1,4 @@
+{
+  "crates": "{n, plural, one {# league crate} other {# league crates}}",
+  "paid": "Weekly league: you finished #{rank}. {items}"
+}
