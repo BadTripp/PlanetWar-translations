@@ -1,5 +1,5 @@
 {
-  "bitBroken": "A {rarity} Bit ({bay}) is worn out and switched off: repair it at the Forge.",
+  "bitBroken": "A {rarity} Bit ({bay}) is worn out: it works at half strength until you repair it at the Forge.",
   "passExpired": "Your Space Border pass expired: back to Frontier IV.",
   "needLevel": "The Space Border opens at level {level}.",
   "locked": "Space Border {n} is locked: defeat the guardian of Space Border {prev}.",

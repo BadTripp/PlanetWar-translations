@@ -62,12 +62,16 @@
   "recapHint_crush": "A braced ship answers it.",
   "recapHint_plague": "Something in a squad can cure it.",
   "recapHint_rend": "A squad mate's repairs can keep up with it.",
+  "name_rift": "Missed rift",
+  "glyph_rift": "Too few ships were in the green circle when the rift closed.",
+  "recap_rift": "The rift hit the whole squad when too few ships closed it.",
+  "recapHint_rift": "Attack the boss first. If it is targeting someone else, stay in the green circle until it closes.",
   "name_pulse": "Pulse",
   "name_enrage": "Enrage",
   "glyph_pulse": "The guardian sends out a pulse every few seconds that hurts everyone close to it.",
   "glyph_enrage": "Past its timer the boss hits much harder.",
   "recap_pulse": "Its pulse kept hitting you, and it swells the longer the fight lasts.",
   "recap_enrage": "The fight ran past its timer and the boss hit much harder.",
-  "recapHint_pulse": "Defense Bits blunt it, and a faster kill ends it before it swells.",
+  "recapHint_pulse": "Area resistance on your defense Bits blunts it, and a faster kill ends it before it swells.",
   "recapHint_enrage": "Watch the timer on the boss card: more damage, or a squad that focuses its fire, ends it in time."
 }
