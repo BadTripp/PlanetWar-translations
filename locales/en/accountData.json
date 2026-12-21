@@ -12,5 +12,7 @@
   "deleteButton": "Delete account",
   "deleting": "Deleting your account…",
   "nameMismatch": "That is not your pilot name.",
-  "close": "Close"
+  "close": "Close",
+  "newsletterLabel": "Email me Planet War news: updates, events and offers. I am at least 16. Optional, you can turn it off in Settings.",
+  "newsletterSaved": "Newsletter preference saved."
 }

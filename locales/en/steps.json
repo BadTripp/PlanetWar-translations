@@ -45,11 +45,8 @@
   "gatesLeadToFarther2": "Farther sectors are reached through gates, and they have tougher aliens and better rewards. Fly onto a gate and tap JUMP. Check the Galaxy map for the route.",
   "trainingComplete": "Training complete",
   "yourFirstMission": "Your first mission",
-  "yourFirstMissionText": "Mine at least 1 ore from a resource node in this sector. Active missions show here, with what to do next. Reward: Dart Rockets and Arc Cells.",
-  "yourFirstMissionText2": "Mine at least 1 ore from a resource node in this sector. Active missions show here, with what to do next. Reward: Dart Rockets and Arc Cells.",
-  "missionBoard": "The mission board",
-  "missionBoardText": "Open Missions here for more missions, daily operations and weekly quests. The sector is yours now.",
-  "missionBoardText2": "Tap ☰ and open Missions for more missions, daily operations and weekly quests. The sector is yours now.",
+  "boardHandover": "From now on you choose: open Missions for your next goal.",
+  "firstHuntText": "Destroy 3 Tardi, the alien you just fought. Active missions show on screen, and an arrow points to the goal. Reward: Arc Cells.",
   "yourStation": "Your station",
   "yourStationText": "This is your station. The pulsing ring around it is the safe zone: nobody can attack you inside, and it's the only place you can change equipment. Come back here when you're hurt.",
   "stationLabel": "STATION"

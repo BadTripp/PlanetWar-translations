@@ -1,4 +1,9 @@
 {
+  "depthCheckpoint": "Choose a Fissure route from a Bit station or after securing the current node.",
+  "depthMatrixMissing": "Reconfiguring this Bit requires Matrix fragments from the Fissure and compatible Marks.",
+  "depthMatrixUsed": "The Matrix replaced the affix.",
+  "depthPass": "Renew your Space Border pass before opening the next Fissure node.",
+  "craftTrialMissing": "You do not have the compatible component or Marks for this operation.",
   "bitBroken": "A {rarity} Bit ({bay}) is worn out: it works at half strength until you repair it at the Forge.",
   "passExpired": "Your Space Border pass expired: back to Frontier IV.",
   "needLevel": "The Space Border opens at level {level}.",
