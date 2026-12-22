@@ -22,7 +22,7 @@
   "invaded": "Invasion · {n} pilots inside · rifts shut",
   "invadedHint": "Only one side gets out: destroy the others",
   "waitLeader": "{name} chooses: deeper or out",
-  "yourCall": "Your call: fly into a rift",
+  "yourCall": "Your call: pick one and the ship flies in",
   "band.crack": "Crack",
   "band.rift": "Rift",
   "band.heart": "Heart",
@@ -38,11 +38,15 @@
   "enraged": "Enraged ×{n}",
   "nextMods": "Next: {mods}",
   "noMods": "no modifiers",
-  "deepReward": "Deep exit: Epic or better, +{shards} Shards, you pick the bay",
+  "deepReward": "Rare or better, +{shards} Shards",
   "pickBay": "Bay of your Bit:",
   "bay.weapons": "Weapons",
   "bay.defense": "Defense",
   "bay.maneuver": "Maneuver",
   "bay.system": "System",
-  "bayAny": "Any"
+  "bayAny": "Any",
+  "flying": "Flying to the rift",
+  "minimize": "Minimize",
+  "expand": "Expand",
+  "drag": "Drag to move, double click to reset"
 }

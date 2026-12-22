@@ -26,6 +26,8 @@
   "bay.maneuver": "Maneuver",
   "bay.system": "System",
   "all": "All",
+  "abyssProgress": "{sector} · {rarity} Mk {mk} for your weakest bay in {n, plural, one {# drop} other {# drops}}",
+  "abyssRules": "In the Abyss every {n}th Bit is aimed at your weakest bay, at the sector's best Mk: Rare, Epic or, once per cycle, a Prototype. Mk V drops only in Abyss III.",
   "fuse": "Fuse",
   "fuseHint": "Pick three spare Bits of the same rarity, bay and context: {n}/3",
   "fuseGo": "Fuse into one",
@@ -102,8 +104,9 @@
   "stageForge": "Forge",
   "dropsMk": "Bits drop up to Mk {mk}",
   "forgeOff": "Read-only",
-  "replaces": "Replaces {name}",
-  "intoEmpty": "Into an empty bay",
+  "replaces": "If you fit it, it takes the place of your {rarity} Bit in the {bay} bay",
+  "replacesAnomaly": "If you fit it, it takes the place of {name} in the {bay} bay",
+  "intoEmpty": "If you fit it, it goes into the empty {bay} bay",
   "noChange": "No change to your power",
   "isOn": "Installed",
   "kForge": "Forge",
@@ -314,5 +317,9 @@
   "tab.rowTitle": "Extend tab",
   "tab.rowText": "Add one row ({n} places) to this tab for {price} credits. A tab grows up to {max} rows.",
   "tab.rowYes": "Extend",
-  "tab.rowFull": "This tab is at its full size."
+  "tab.rowFull": "This tab is at its full size.",
+  "rewards": "Where the best Bits come from",
+  "bossRule": "Each raid or sector boss gives you its Bit once every {h} hours.",
+  "bossWait": "Recharging: {list}.",
+  "mk5Rule": "Mk V Bits raise the limit of their bay: up to +{low}% without them, up to +{high}% with every socket on Mk V."
 }

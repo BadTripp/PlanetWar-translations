@@ -57,5 +57,14 @@
   "inRecovery": "Move this Bit into a tab first.",
   "noCreditsTab": "A new tab costs {price} credits.",
   "scrapped": "{n} Bits broken into Shards.",
-  "noCreditsRow": "One more row costs {price} credits."
+  "noCreditsRow": "One more row costs {price} credits.",
+  "forgeNo.stat": "This stat doesn't work outside the Space Border: pick another one.",
+  "forgeNo.slot": "This Bit has no room for another stat.",
+  "forgeNo.potential": "This Bit has no Potential left for this.",
+  "forgeNo.locked": "That stat is locked.",
+  "forgeNo.fractured": "That stat is fractured and can't be refined.",
+  "forgeNo.grade": "That stat is already at its highest grade.",
+  "forgeNo.missing": "Pick a stat on the Bit first.",
+  "forgeNo.anomaly": "An Anomaly can't be changed this way.",
+  "bossBitWait": "{name}: its Bit is ready again in {h} h {m} min."
 }

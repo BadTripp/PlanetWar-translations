@@ -9,5 +9,7 @@
   "railShop": "Shop",
   "railMissions": "Missions",
   "railMap": "Map",
-  "railMore": "More"
+  "railMore": "More",
+  "railBits": "Bits",
+  "bitsLoading": "Your Bits are still loading, try again in a moment."
 }

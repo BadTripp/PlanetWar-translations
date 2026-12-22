@@ -15,5 +15,7 @@
   "fractureInvaded": "Invasion! Other pilots came into the Fracture. The rifts are shut: only one side gets out.",
   "fractureHeld": "The other side is gone: the Fracture is yours.",
   "fractureLost": "Your side lost the Fracture. Take it back or die trying.",
-  "fractureEnraged": "The Fracture is enraged: the aliens hit harder the longer this wave lasts."
+  "fractureEnraged": "The Fracture is enraged: the aliens hit harder the longer this wave lasts.",
+  "fractureStarted": "This Fracture has already started: only pilots of another company can still come in, as invaders.",
+  "fractureInvader": "You invaded the Fracture: while its pilots live you can only fight them. Destroy them and the Fracture, with its reward, is yours."
 }
