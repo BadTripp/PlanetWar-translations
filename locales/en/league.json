@@ -88,5 +88,11 @@
   "guidePrizeAce": "Aces win a package of ammunition in a reactor crate, and pick Burst Cells or Barrage Cells when they open it. The amount is fixed by your effort league and the rank: the first place wins 10,000 Burst Cells in Patrol up to 20,000 in Vanguard, or 8,000 Barrage Cells up to 10,000. Every other rank wins a share of it.",
   "guidePrizeRookie": "Rookies win credits and Aether, scaled to their level. At level 15 the first place wins 6,000,000 credits and 25,000 Aether; lower levels win a smaller share of it, and every other rank wins a share too.",
   "ammoOr": "or",
-  "ammoPackage": "{n} {name}"
+  "ammoPackage": "{n} {name}",
+  "measure_riftAshen": "Fastest clear of the Ashen Threshold, from wave 1 to the end in one run.",
+  "measure_riftVoideye": "Fastest clear of the Void Eye, from wave 1 to the end in one run.",
+  "measure_riftCrown": "Fastest clear of the Abyssal Crown, from wave 1 to the end in one run.",
+  "measure_fracture": "Deepest step cleared in an Abyss Fracture.",
+  "stepValue": "step {n}",
+  "toPassTime": "{gap} faster to pass #{rank}"
 }

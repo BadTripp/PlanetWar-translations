@@ -2,5 +2,18 @@
   "expeditionLost": "Your ship was destroyed: expedition loot lost ({xp, number} XP · {credits, number} CR · {aether, number} Aether).",
   "hardened": "This nest has hardened (level {n}): it is tougher and hits harder, for the same rewards.",
   "squadBonus": "Abyss squad: {n} pilots fighting together, +{pct}% on the kill reward, split equally.",
-  "packRule": "Abyss squad: heavy aliens gain +{hp}% health and +{dmg}% damage for each extra pilot attacking them."
+  "packRule": "Abyss squad: heavy aliens gain +{hp}% health and +{dmg}% damage for each extra pilot attacking them.",
+  "fractureOpened": "Space tore open where your target died: an Abyss Fracture. Fly into it and press J before it closes.",
+  "fractureCleared": "Fracture step {depth} cleared. Left rift: climb out with the Bit. Right rift: go deeper (aliens hit harder, rarer Bit).",
+  "fractureDeeper": "Step {depth}: the aliens hit harder.",
+  "fractureReward": "You climbed out of the Fracture at step {depth}: the Bit is yours.",
+  "fractureClaimed": "{name} climbed out first and took the Fracture's Bit.",
+  "fractureGone": "That fracture has closed.",
+  "fractureSquad": "{name} tore open an Abyss Fracture in {sector}: the squad can go in together.",
+  "fractureContested": "Invasion: both rifts stay shut until only one side is left inside.",
+  "fractureLeaderDecides": "{name} decides for your side: go deeper or climb out.",
+  "fractureInvaded": "Invasion! Other pilots came into the Fracture. The rifts are shut: only one side gets out.",
+  "fractureHeld": "The other side is gone: the Fracture is yours.",
+  "fractureLost": "Your side lost the Fracture. Take it back or die trying.",
+  "fractureEnraged": "The Fracture is enraged: the aliens hit harder the longer this wave lasts."
 }
