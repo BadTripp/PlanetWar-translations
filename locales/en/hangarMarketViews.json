@@ -196,5 +196,7 @@
   "slotDone": "Done",
   "slotDoneAria": "Stop choosing for this slot",
   "slotPickedHint": "Click an item to put it here · Esc or Done to go back",
-  "ctrlRemoveHint": "Ctrl+click a fitted module to remove it"
+  "ctrlRemoveHint": "Ctrl+click a fitted module to remove it",
+  "configFlying": "Your ship is flying this one",
+  "configUse": "Use config {n}"
 }

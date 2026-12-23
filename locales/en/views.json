@@ -80,5 +80,12 @@
   "rankPveHalf": "PvE score",
   "rankPveHalfHint": "experience, level, aliens, missions",
   "rankPvpHalf": "PvP score",
-  "rankPvpHalfHint": "honor; both halves weigh the same"
+  "rankPvpHalfHint": "honor; both halves weigh the same",
+  "timesDestroyed": "Deaths",
+  "riftsTitle": "Rifts cleared",
+  "riftsNone": "No rift cleared yet.",
+  "riftClears": "{n, plural, one {# clear} other {# clears}}",
+  "riftCleared": "Cleared",
+  "riftBest": "Best {time}",
+  "riftNoTime": "No time yet"
 }
