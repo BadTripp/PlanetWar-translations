@@ -277,6 +277,7 @@
   "tab.renameTitle": "Name of tab {n}",
   "tab.renameYes": "Save",
   "tab.select": "Select",
+  "tab.show": "Show",
   "tab.markAll": "Select all",
   "tab.scrapMarked": "Break {n}",
   "tab.scrapTitle": "Break {n} Bits?",
